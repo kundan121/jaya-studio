@@ -1,0 +1,6 @@
+{
+ "image": "mosh_turn_front__v2_s961242221.png",
+ "note": "PROVISIONAL readings from tools/grid_view.py on front take b; re-read on the creative-pass master before v1.0 is frozen",
+ "y": {"ear_tip": 100, "skull_top": 120, "eye_line": 209, "chin": 303, "shoulder": 360, "hem": 812, "sole": 1068},
+ "x": {"head_left": 309, "head_right": 640, "eye_l_outer": 418, "eye_l_inner": 449, "eye_r_inner": 503, "eye_r_outer": 535, "shoulder_left": 250, "shoulder_right": 700, "body_left": 158, "body_right": 784}
+}

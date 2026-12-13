@@ -1,0 +1,6 @@
+{
+ "image": "hollis_turn_front__v2_s1521907574.png",
+ "note": "PROVISIONAL readings (1 Dec 2026, rev 2 stripe-free) from tools/grid_view.py on front take a; ear_tip and sole from a background mask, the rest by eye (+-4 px). Re-read on the creative-pass master before v1.0 is frozen",
+ "y": {"ear_tip": 74, "skull_top": 123, "eye_line": 188, "chin": 268, "shoulder": 372, "waist": 634, "hem": 940, "crotch": 945, "sole": 1503},
+ "x": {"head_left": 378, "head_right": 566, "eye_l_outer": 408, "eye_l_inner": 456, "eye_r_inner": 492, "eye_r_outer": 539, "shoulder_left": 325, "shoulder_right": 619, "body_left": 241, "body_right": 700}
+}

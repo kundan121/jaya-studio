@@ -1,0 +1,273 @@
+{
+ "lead": "mosh",
+ "status": "v1.0: Bible frozen on 7 Dec 2026 (owner card 59413413 on JAY-74). Valid for publishing.",
+ "sources": {
+  "palette": {
+   "file": "D:\\youtube_channel\\characters\\mosh\\palette.json",
+   "sha256": "a50375e2ac7112822e7fb48df3fe17eedfad483fd573888c1669e66ea14f852d"
+  },
+  "proportions": {
+   "file": "D:\\youtube_channel\\characters\\mosh\\proportions.json",
+   "sha256": "364c825042f649225c1fd7865e6425a4abef8b9110e9f655209fa3d4926bef2a"
+  },
+  "selected": {
+   "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\selected.json",
+   "sha256": "28a2e8199fc2eb946052d9ab23fcd5ae2c031570de10ba766f73d0ddcce34e11"
+  },
+  "qa_md": {
+   "file": "D:\\youtube_channel\\characters\\mosh\\bible_draft\\50_qa.md",
+   "sha256": "6c4666cbc02e292f35618b8e274c65a4b9e1eca0e9f52737509c5ed04810a697"
+  },
+  "check4_targets": {
+   "file": "D:\\youtube_channel\\pipeline\\continuity_qa\\check4_targets.json",
+   "sha256": "cc25926b9f30ca90d92421678de1a25a73686b20d68b1fad01f30307629d8710"
+  }
+ },
+ "check1_palette_gate": {
+  "region": "hoodie",
+  "hex": "#F1BA5F",
+  "mask_hsv": {
+   "hue": [
+    35,
+    60
+   ],
+   "smin": 0.45,
+   "vmin": 0.45
+  },
+  "max_dE": 8.0,
+  "max_hue_deg": 6.0,
+  "min_pixels": 500
+ },
+ "check2_palette_advisory": {
+  "max_dE": 12.0,
+  "min_pixels": 200,
+  "regions": [
+   {
+    "region": "fur",
+    "hex": "#967B6A",
+    "L": [
+     38,
+     66
+    ],
+    "C": [
+     4,
+     18
+    ],
+    "h": [
+     30,
+     90
+    ]
+   },
+   {
+    "region": "dark",
+    "hex": "#312421",
+    "L": [
+     0,
+     26
+    ],
+    "C": [
+     0,
+     14
+    ],
+    "h": null
+   },
+   {
+    "region": "cream",
+    "hex": "#F3E4D6",
+    "L": [
+     72,
+     100
+    ],
+    "C": [
+     6,
+     30
+    ],
+    "h": [
+     55,
+     100
+    ]
+   }
+  ]
+ },
+ "check3_identity": {
+  "references": [
+   {
+    "view": "turn_front",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_turn_front__v2_s961242221.png",
+    "sha256": "f8920bc2f089bef4102e50d82be3025030c3489efdf24a296f06ea34b19c789a"
+   },
+   {
+    "view": "turn_34",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_turn_34__v2_s1762292089.png",
+    "sha256": "7540df2f3699833b9d8b0acaf64d544f1cf3596cbdb48252fd67f07edc621ec2"
+   },
+   {
+    "view": "turn_side",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_turn_side__v2_s279218473.png",
+    "sha256": "999a4a8cd08fe4f64ff853aedd0c5fccb8341a9f555d9e1a02e06ec216b8d67b"
+   },
+   {
+    "view": "turn_back",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_turn_back_s1493057708.png",
+    "sha256": "ae738cca891bcc383d4a7108ac8941fabbf4e3d6bc0450386ecb638e13a05f51"
+   },
+   {
+    "view": "expr_00",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_00_happy__v2_s1290459538.png",
+    "sha256": "63f6b75fdaf28592f91bca33f4ff763e70995540747f71d40ace71123e8c7017"
+   },
+   {
+    "view": "expr_01",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_01_sad__v2_s711187755.png",
+    "sha256": "4a44b9cd7965d00c92880aa506ca7e2861ac7e6229ddd77000650ff348535906"
+   },
+   {
+    "view": "expr_02",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_02_angry__v2_s2061254239.png",
+    "sha256": "e369638fca5599e5f598f0323c88631c00e8b98a8992612d27555a4587fa1108"
+   },
+   {
+    "view": "expr_03",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_03_surprised__v2_s647429251.png",
+    "sha256": "8d3f6c9bd85db94bc1ee25ec2c012ee6ca103be2740da97fa8932f8f91a7c342"
+   },
+   {
+    "view": "expr_04",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_04_scared__v2_s1511630565.png",
+    "sha256": "25ceae4a8b491bc67135bb396252c14baabdb0b127b1a60dcb6da208bbef42f3"
+   },
+   {
+    "view": "expr_05",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_05_smug__v2_s1367783160.png",
+    "sha256": "6e2a8c4febe511e19a39e4e0c45de929280b60f3d876cee01b40ee1b17c95895"
+   },
+   {
+    "view": "expr_06",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_06_embarrassed__v2_s1080236004.png",
+    "sha256": "6fcc011317300f8113ef9f80e84b33cff5597321075398c5f62ec7c5db0d4fae"
+   },
+   {
+    "view": "expr_07",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_07_bored__v2_s841304460.png",
+    "sha256": "ac2632354ba61497c04c31f91ff95c5ff8cd45cc290ccca7a2e7cd62ba42f271"
+   },
+   {
+    "view": "expr_08",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_08_sleepy__v2_s1119275485.png",
+    "sha256": "191226995b3558643df2ebc8e3ddff18b3e203aca4c0a63c3c4fb7cf65a995c4"
+   },
+   {
+    "view": "expr_09",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_09_excited__v2_s1792049099.png",
+    "sha256": "4f1f9c84712d850b112bacd92cf4461b4ada1f68e676236b0c77ebf48bf41795"
+   },
+   {
+    "view": "expr_10",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_10_confused__v2_s1755978900.png",
+    "sha256": "38b94768c02712b99d50169e1971fdd695e9f6b290846657ee460019c9b7303f"
+   },
+   {
+    "view": "expr_11",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_11_disgusted__v2_s2038241548.png",
+    "sha256": "6235762ae88c02270ff4e01899f6f6435369025498cd39f66f3416bf0d6a2b18"
+   },
+   {
+    "view": "expr_12",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_12_determined__v2_s1286271478.png",
+    "sha256": "3be30564914287574a84cd7526c33576018dab4ae4fad7a62c1d23b58e5850d9"
+   },
+   {
+    "view": "expr_13",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_13_smirking__v2_s1382247990.png",
+    "sha256": "03ac5ffcf410dc943fff74a93320683f1bbed9ac2e1b1a379d85ff3f753af348"
+   },
+   {
+    "view": "expr_14",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_14_crying__v2_s394476062.png",
+    "sha256": "d1badd6ff1e0008986b639418d0167a8383aebde1bfbafa73ba1a7caa6742934"
+   },
+   {
+    "view": "expr_15",
+    "file": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_expr_15_laughing__v2_s1432822233.png",
+    "sha256": "f67da3905d958831fe1d846e6e107545fb828682ac4cd613acdf7e82f87c1065"
+   }
+  ],
+  "models": [
+   "dinov2-base",
+   "clip-vit-l-14-laion2b"
+  ],
+  "threshold": {
+   "dinov2-base": null,
+   "clip-vit-l-14-laion2b": 0.8
+  },
+  "threshold_note": "CLIP >= 0.80 for both leads (owner card 59413413 on JAY-74). DINOv2 is recorded for information only. To be replaced by the 5th percentile of approved pilot shots, with the owner's approval.",
+  "gate": [
+   "clip-vit-l-14-laion2b"
+  ],
+  "info_only": [
+   "dinov2-base"
+  ]
+ },
+ "check4_proportions": {
+  "tolerance": 0.1,
+  "targets": {
+   "heads_tall": 4.6361,
+   "body_width_over_figure": 0.6472,
+   "shoulder_width_over_head_width": 1.6939
+  },
+  "gate": [
+   "heads_tall",
+   "body_width_over_figure"
+  ],
+  "advisory": {
+   "shoulder_width_over_head_width": {
+    "review_beyond": 0.15
+   }
+  },
+  "decision": "JAY-61 Art Director decisions on check 4 v2, 2026-12-07",
+  "applies_to": "only frames that pass the pose gate (whole body, standing on both feet, arms down, facing the viewer, unblocked); other frames are SKIPPED and logged with the failed gate field",
+  "targets_source": "check4_targets.json (mean of 4 crops of mosh_turn_front__v2_s961242221.png)",
+  "hand_measured_proportions_json": {
+   "heads_tall": 4.7685,
+   "body_width_over_figure": 0.6467,
+   "shoulder_width_over_head_width": 1.3595
+  }
+ },
+ "check5_outfit": [
+  "Is the hoodie a muted mustard (not bright or neon yellow), plain, with the hood down?",
+  "Are the sleeves pushed up to the forearms, with a front pouch pocket and drawstrings?",
+  "Is the hoodie free of logos, print, pattern and zip?",
+  "Is he without trousers and shoes (when the legs and feet are in frame)?",
+  "When his paws are in frame: are they dark brown-black (not pink or tan), with five digits (four fingers and a thumb) on each hand?"
+ ],
+ "check6_markings": [
+  "Is the black bandit mask symmetric, outlined in cream, with a cream brow patch above each eye?",
+  "Are both ears short with rounded tips and a cream rim, and is there no scar or torn ear?",
+  "When the end of the tail is in frame: does it end in a dark tip? When the whole tail is in frame: 2 to 4 dark rings before the tip (the tip is not a ring)?"
+ ],
+ "vlm_accepted": {
+  "check5": true,
+  "check6": true,
+  "check4": true
+ },
+ "vlm_accepted_record": {
+  "checks": [
+   "check5",
+   "check6"
+  ],
+  "decided_by": "owner (Paperclip card 84a4a479 on JAY-53, accepted 2026-12-07T06:11:58Z)",
+  "basis": "JAY-53 document vlm-acceptance-summary rev 1",
+  "condition": "gates only once questions\\<lead>.json is no longer DRAFT (Bible v1.0); enforced in run_qa.vlm_gate",
+  "questions_sha256": "4407ca2843cd94ce50e56a9bf06e85312a676a5f91fbbc58f57fe1ba0262a63a"
+ },
+ "vlm_accepted_record_check4": {
+  "checks": [
+   "check4"
+  ],
+  "decided_by": "owner (Paperclip card ebf5e0de on JAY-9, accepted 2026-12-07T07:34:25Z)",
+  "basis": "JAY-9 comment 2f4cabf7; eval D:\\studio_media\\logs\\continuity_qa\\check4v2_eval_20261207_125052.json; Art Director decisions JAY-61",
+  "condition": "a check-4 PASS counts only while the profile status is not DRAFT (targets re-measured on the v1.0 masters); enforced in run_qa.vlm_gate. A FAIL always fails.",
+  "prop4_sha256": "2eee777974a7b90f65bd7e2561f2593efbbfa5b739d1ac1d8ff5a4f4c452b7d9",
+  "vlm_sha256": "9e9b066b1a66843b74809bdf26d35398c1d32a3b3e26bce8bbce44ea40722cb1"
+ }
+}

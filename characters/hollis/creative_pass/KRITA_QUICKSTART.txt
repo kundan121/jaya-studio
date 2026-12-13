@@ -1,0 +1,32 @@
+KRITA QUICKSTART: Hollis creative pass
+====================================
+Krita is free and open source (krita.org). Installing it is your choice; the studio has not installed it for you.
+The Krita Python scripting that exists inside Krita is NOT needed for any of this.
+
+ONE-TIME SETUP
+ 1. Install Krita (the current stable release is the 5.3 line, or 6.0).
+ 2. Import the locked colours: open the Palette docker, click the icon at its bottom-left, choose "import resources", pick
+      D:\youtube_channel\characters\hollis\creative_pass\hollis_locked_palette.gpl
+    Now the locked colours are one click away, so you never guess a colour.
+
+FOR EACH VIEW  (start with front, then face_closeup, hands, three_quarter, side, back)
+ 1. File > Open: kra\START_hollis_<view>.ora . You will see the AI image at the bottom and empty layers above it.
+ 2. Lock the bottom layer ("AI SOURCE") with its padlock. Lower its opacity to about 40 percent so your own strokes show.
+ 3. Paint on the named layer above (FACE, HANDS and FEET, TAIL, OUTFIT). Make real choices of shape and spacing: a straight trace or one
+    filter does not count as your creative work. The target for each job is in the Bible, section 2 (design lock).
+ 4. File > Save As: kra\YYYYMMDD_<view>_v1.kra  (keep the layers).
+ 5. File > Export: masters\YYYYMMDD_<view>_master.png (final flat image), and also kra\YYYYMMDD_<view>_v1.ora (layers) if you want the
+    automatic facts report below.
+ 6. Evidence: a screen recording, or screenshots with the clock visible, into evidence\ .
+
+THEN ASK FOR THE FACTS REPORT (optional, quick; I or you can run it)
+    D:\studio_media\envs\comfy\python.exe -I -X utf8 D:\youtube_channel\characters\tools\cp_kit.py check hollis <the .ora or .png>
+It prints whether the AI source layer is untouched, how much of the figure you painted, and how close your colours are to the locked
+palette. It writes evidence\<name>_check.json.
+
+LOG IT (one row per view; the sign-off line goes at the end of the log)
+    D:\studio_media\envs\comfy\python.exe -I -X utf8 D:\youtube_channel\characters\tools\cp_kit.py log hollis --view front ^
+        --source hollis_front_AI.png --master masters\<your master>.png --changes "what you changed and why" --minutes 90 --name "Your name"
+
+Rules while you work: keep the design (palette, proportions, outfit are locked; ask first if you want a change). No other AI tools: no
+generative fill, no AI upscale. Never copy or trace another character. Never edit a file in sources\ or sheets\.

@@ -1,0 +1,26 @@
+{
+ "_note": "Prop-presence check config (JAY-9). Which props a shot checks comes from its approved script (score_images.py --props <names>).",
+ "prop_check": {
+  "method": "prop_check.py (the vision model gives present + box only; code measures paper pixels and print)",
+  "adopted": "Art Director, JAY-9 comment 4f0c10e1, 13 Dec 2026: gating for shots whose script has a held or used prop",
+  "status": "PROVISIONAL thresholds: re-check on the first shot with a different prop and after 200 production frames",
+  "thresholds": {
+   "PAPER_L": 72.0,
+   "PAPER_C": 20.0,
+   "INK_L": 45.0,
+   "MIN_PAPER_PX": 400,
+   "WHOLE_PAPER_PX": 2500,
+   "MIN_INK": 0.01
+  },
+  "rules": "FAIL = vision model reports no prop (a prop hidden behind a back-view holder also FAILs, AD ruling 2); REVIEW = < 400 or < 2500 paper px, or no print; REVIEW is never a pass",
+  "version": "prop_check v1",
+  "sha256": "964fbc70b003db2a1ea0491b73f26ead8cddfde5fa41e2f0ea2bd318d4e46133",
+  "validation": "JAY-9 comment 5290e71d: eval_prop.py, logs\\continuity_qa\\prop_eval_v1*.jsonl (missing 7/7 FAIL, present 0/53 FAIL)"
+ },
+ "props": {
+  "notice": {
+   "desc": "the sheet of paper (a printed notice) that the cat woman is holding",
+   "first_shot": "v3_two_chars hallway (JAY-231)"
+  }
+ }
+}

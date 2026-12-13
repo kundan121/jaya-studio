@@ -1,0 +1,6 @@
+855ffc27853515d9d606f00dd377eff61d553d03543a47b0101ec11a6b9d1763  hollis_front_AI.png   (copy of sheets/hollis_turn_front__v2_s1521907574.png)
+73a7c659806afaf6cbf33df993f66614d0a1723165e41cbf6bef689450a4271e  hollis_three_quarter_AI.png   (copy of sheets/hollis_turn_34__v2_s735104511.png)
+9229c219887b6aa78cd75dc1d80a907147fbbeebaca1c57d5a04538b7d982dec  hollis_side_AI.png   (copy of sheets/hollis_turn_side__v2_s1517973842.png)
+dffc60484b3c332b244046cb44ceeb198dbd759c5d9ba7bf594eb5036aaeea6d  hollis_back_AI.png   (copy of sheets/hollis_turn_back__v2_s1802774523__pn.png)
+23fe1354f4b450f035da880a64c3e28d55f5a748938339ca6c02fd9886da662c  hollis_face_closeup_AI.png   (copy of sheets/hollis_mouth_closed__v2_s987581574.png)
+11ac767a3973f123160e49d7cead1d27e20f56571dbf06c50cadfea266db6d20  hollis_hands_AI.png   (copy of sheets/hollis_hands__v2_s983035374.png)

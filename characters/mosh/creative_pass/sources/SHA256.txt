@@ -1,0 +1,6 @@
+f8920bc2f089bef4102e50d82be3025030c3489efdf24a296f06ea34b19c789a  mosh_front_AI.png   (copy of sheets/mosh_turn_front__v2_s961242221.png)
+7540df2f3699833b9d8b0acaf64d544f1cf3596cbdb48252fd67f07edc621ec2  mosh_three_quarter_AI.png   (copy of sheets/mosh_turn_34__v2_s1762292089.png)
+999a4a8cd08fe4f64ff853aedd0c5fccb8341a9f555d9e1a02e06ec216b8d67b  mosh_side_AI.png   (copy of sheets/mosh_turn_side__v2_s279218473.png)
+ae738cca891bcc383d4a7108ac8941fabbf4e3d6bc0450386ecb638e13a05f51  mosh_back_AI.png   (copy of sheets/mosh_turn_back_s1493057708.png)
+27ccf404d13e1fec2875b3d1d4bdaa0111eda6699da44024bb6ca10ad2abc5bc  mosh_face_closeup_AI.png   (copy of sheets/mosh_mouth_closed__v2_s225846899.png)
+0e06f1687b6f2892a83795638a71f9a385c4286e48dc3bd7ca2e61e24bfea33f  mosh_hands_AI.png   (copy of sheets/mosh_hands__v2_s1014737698.png)

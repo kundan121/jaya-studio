@@ -1,0 +1,25 @@
+{
+ "what": "Stripe-free master: the user's approved pick with every stripe, spot and dark marking removed (Story Bible 3.1: one warm single tone).",
+ "decision": "User answered 'Follow the Story Bible: no stripes' on the JAY-16 review card, 2026-12-01.",
+ "approved_pick": "hollis_c036_s1250669528.png",
+ "approved_pick_sha256": "68878f0e40e44a2bd8ac7cbf79bae02578b2ae154f806bc91e328d583011522c",
+ "master": "hollis_c036_nostripes_s1504181336.png",
+ "master_sha256": "dcb5710c19a59c4b2f0b70180d7fbc6d4d94f504cf181b9c9af8547ec4eee477",
+ "made_by": "Qwen-Image-Edit-2511 fp8 (Apache-2.0), tool hollis_nostripes_master.py -> edit_view2.py",
+ "take": {
+  "file": "hollis_master_nostripe_s1504181336.png",
+  "seed": 1504181336,
+  "model": "qwen_image_edit_2511_fp8mixed",
+  "steps": 20,
+  "cfg": 2.5,
+  "denoise": 1.0,
+  "sampler": "euler/simple",
+  "source": "hollis_c036_s1250669528.png",
+  "instruction": "Remove every stripe, spot and dark marking from this cat character. All of her fur becomes one plain, smooth, even, warm oatmeal-tan colour, the same tan as the fur on her arms and hands: the forehead, cheeks, face, neck, outer ears and the whole tail. The tail has no rings, no stripes and no dark tip: it is plain oatmeal-tan from the base to the tip. The ears have plain tan outer edges and tips and keep their blush-pink inner ears. Keep everything else exactly the same: the same pale lime-green eyes with slit pupils and the same black eyeliner wings, the same pink nose and whiskers, the same calm closed-mouth smile, the same pose and framing, the same white collared shirt, the same dark forest-green open cardigan, the same black trousers, the same painterly 2D style and the same plain light grey background.",
+  "negative": "stripes, tabby markings, spots, rings on the tail, dark tail tip, dark ear tips, dark patches, two-tone fur, blurry, text, letters, writing, watermark, extra limbs, deformed hands, different outfit, different colours, oversaturated, neon",
+  "port": 8189,
+  "tool": "edit_view2"
+ },
+ "chosen_because": "Closest to the approved pick: fur tone matches the pick's lit arm fur (#CBA883 vs #CCA988), same calm closed-mouth expression and eye shape, plain tail and face, cardigan key-light dE 0.9 from the pick, pose and outfit unchanged.",
+ "promoted_utc": "2026-12-01T04:13:53Z"
+}

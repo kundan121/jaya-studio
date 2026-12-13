@@ -1,0 +1,336 @@
+{
+ "lead": "mosh",
+ "trigger": "LEmosh",
+ "created_utc": "2026-11-30T19:19:57Z",
+ "note": "Seed set from the selected model-sheet views. Plain backgrounds by design; JAY-20 adds background variety by compositing. Draft until the Bible is approved; the creative-pass masters replace the front, three-quarter, side and back views.",
+ "images": [
+  {
+   "view": "turn_front",
+   "group": "turn",
+   "file": "sheets/mosh_turn_front__v2_s961242221.png",
+   "sha256": "f8920bc2f089bef4102e50d82be3025030c3489efdf24a296f06ea34b19c789a",
+   "caption": "LEmosh, front view, standing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 961242221 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "turn_34",
+   "group": "turn",
+   "file": "sheets/mosh_turn_34__v2_s1762292089.png",
+   "sha256": "7540df2f3699833b9d8b0acaf64d544f1cf3596cbdb48252fd67f07edc621ec2",
+   "caption": "LEmosh, three-quarter view, standing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1762292089 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "turn_side",
+   "group": "turn",
+   "file": "sheets/mosh_turn_side__v2_s279218473.png",
+   "sha256": "999a4a8cd08fe4f64ff853aedd0c5fccb8341a9f555d9e1a02e06ec216b8d67b",
+   "caption": "LEmosh, side view, standing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 279218473 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "turn_back",
+   "group": "turn",
+   "file": "sheets/mosh_turn_back_s1493057708.png",
+   "sha256": "ae738cca891bcc383d4a7108ac8941fabbf4e3d6bc0450386ecb638e13a05f51",
+   "caption": "LEmosh, back view, standing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1493057708 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "expr_00_happy",
+   "group": "expr",
+   "file": "sheets/mosh_expr_00_happy__v2_s1290459538.png",
+   "sha256": "63f6b75fdaf28592f91bca33f4ff763e70995540747f71d40ace71123e8c7017",
+   "caption": "LEmosh, head and shoulders, happy expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1290459538 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_01_sad",
+   "group": "expr",
+   "file": "sheets/mosh_expr_01_sad__v2_s711187755.png",
+   "sha256": "4a44b9cd7965d00c92880aa506ca7e2861ac7e6229ddd77000650ff348535906",
+   "caption": "LEmosh, head and shoulders, sad expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 711187755 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_02_angry",
+   "group": "expr",
+   "file": "sheets/mosh_expr_02_angry__v2_s2061254239.png",
+   "sha256": "e369638fca5599e5f598f0323c88631c00e8b98a8992612d27555a4587fa1108",
+   "caption": "LEmosh, head and shoulders, angry expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 2061254239 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_03_surprised",
+   "group": "expr",
+   "file": "sheets/mosh_expr_03_surprised__v2_s647429251.png",
+   "sha256": "8d3f6c9bd85db94bc1ee25ec2c012ee6ca103be2740da97fa8932f8f91a7c342",
+   "caption": "LEmosh, head and shoulders, surprised expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 647429251 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_04_scared",
+   "group": "expr",
+   "file": "sheets/mosh_expr_04_scared__v2_s1511630565.png",
+   "sha256": "25ceae4a8b491bc67135bb396252c14baabdb0b127b1a60dcb6da208bbef42f3",
+   "caption": "LEmosh, head and shoulders, scared expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1511630565 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_05_smug",
+   "group": "expr",
+   "file": "sheets/mosh_expr_05_smug__v2_s1367783160.png",
+   "sha256": "6e2a8c4febe511e19a39e4e0c45de929280b60f3d876cee01b40ee1b17c95895",
+   "caption": "LEmosh, head and shoulders, smug expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1367783160 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_06_embarrassed",
+   "group": "expr",
+   "file": "sheets/mosh_expr_06_embarrassed__v2_s1080236004.png",
+   "sha256": "6fcc011317300f8113ef9f80e84b33cff5597321075398c5f62ec7c5db0d4fae",
+   "caption": "LEmosh, head and shoulders, embarrassed expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1080236004 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_07_bored",
+   "group": "expr",
+   "file": "sheets/mosh_expr_07_bored__v2_s841304460.png",
+   "sha256": "ac2632354ba61497c04c31f91ff95c5ff8cd45cc290ccca7a2e7cd62ba42f271",
+   "caption": "LEmosh, head and shoulders, bored expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 841304460 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_08_sleepy",
+   "group": "expr",
+   "file": "sheets/mosh_expr_08_sleepy__v2_s1119275485.png",
+   "sha256": "191226995b3558643df2ebc8e3ddff18b3e203aca4c0a63c3c4fb7cf65a995c4",
+   "caption": "LEmosh, head and shoulders, sleepy expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1119275485 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_09_excited",
+   "group": "expr",
+   "file": "sheets/mosh_expr_09_excited__v2_s1792049099.png",
+   "sha256": "4f1f9c84712d850b112bacd92cf4461b4ada1f68e676236b0c77ebf48bf41795",
+   "caption": "LEmosh, head and shoulders, excited expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1792049099 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_10_confused",
+   "group": "expr",
+   "file": "sheets/mosh_expr_10_confused__v2_s1755978900.png",
+   "sha256": "38b94768c02712b99d50169e1971fdd695e9f6b290846657ee460019c9b7303f",
+   "caption": "LEmosh, head and shoulders, confused expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1755978900 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_11_disgusted",
+   "group": "expr",
+   "file": "sheets/mosh_expr_11_disgusted__v2_s2038241548.png",
+   "sha256": "6235762ae88c02270ff4e01899f6f6435369025498cd39f66f3416bf0d6a2b18",
+   "caption": "LEmosh, head and shoulders, disgusted expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 2038241548 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_12_determined",
+   "group": "expr",
+   "file": "sheets/mosh_expr_12_determined__v2_s1286271478.png",
+   "sha256": "3be30564914287574a84cd7526c33576018dab4ae4fad7a62c1d23b58e5850d9",
+   "caption": "LEmosh, head and shoulders, determined expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1286271478 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_13_smirking",
+   "group": "expr",
+   "file": "sheets/mosh_expr_13_smirking__v2_s1382247990.png",
+   "sha256": "03ac5ffcf410dc943fff74a93320683f1bbed9ac2e1b1a379d85ff3f753af348",
+   "caption": "LEmosh, head and shoulders, smirking expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1382247990 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_14_crying",
+   "group": "expr",
+   "file": "sheets/mosh_expr_14_crying__v2_s394476062.png",
+   "sha256": "d1badd6ff1e0008986b639418d0167a8383aebde1bfbafa73ba1a7caa6742934",
+   "caption": "LEmosh, head and shoulders, crying expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 394476062 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "expr_15_laughing",
+   "group": "expr",
+   "file": "sheets/mosh_expr_15_laughing__v2_s1432822233.png",
+   "sha256": "f67da3905d958831fe1d846e6e107545fb828682ac4cd613acdf7e82f87c1065",
+   "caption": "LEmosh, head and shoulders, laughing expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1432822233 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "pose_00_running",
+   "group": "pose",
+   "file": "sheets/mosh_pose_00_running_s1340869952__pn.png",
+   "sha256": "ace1ea8fdd36a4e7f52d460f0f6583a4f694081d8665bbf194bc6c2139f89c3d",
+   "caption": "LEmosh, full body, running, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1340869952 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png + garment colour normalisation (palette_norm.jsonl)"
+  },
+  {
+   "view": "pose_01_jumping",
+   "group": "pose",
+   "file": "sheets/mosh_pose_01_jumping_s1896421678.png",
+   "sha256": "73d638b0ed4dd14a2bac759bda13652b6f0a00dbd305fab394d031c6777fec31",
+   "caption": "LEmosh, full body, jumping, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1896421678 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "pose_02_falling",
+   "group": "pose",
+   "file": "sheets/mosh_pose_02_falling__v2_s1921251095.png",
+   "sha256": "793df871f90956bf151b60f6c71d3c2d8328dc38654e0eed1a8f7839fb85a31c",
+   "caption": "LEmosh, full body, falling backwards, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1921251095 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "pose_03_slipping",
+   "group": "pose",
+   "file": "sheets/mosh_pose_03_slipping__v2_s1892991771.png",
+   "sha256": "34709943f08c95b31691682c86bf1206bd7ab9063856e9addb9929d3d1caac03",
+   "caption": "LEmosh, full body, slipping, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1892991771 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "pose_04_sneaking",
+   "group": "pose",
+   "file": "sheets/mosh_pose_04_sneaking__v2_s480819622.png",
+   "sha256": "da6fa6d94111479a15f08961ef1da855321064854ac04034ab15d5e468523a0b",
+   "caption": "LEmosh, full body, sneaking on tiptoe, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 480819622 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "pose_05_pointing",
+   "group": "pose",
+   "file": "sheets/mosh_pose_05_pointing_s1172762987.png",
+   "sha256": "3258815baf3577b1fd35c1a2c6c2143517fd15bc3e2b33d074ff9e8287f50ab7",
+   "caption": "LEmosh, full body, pointing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1172762987 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "pose_06_shrugging",
+   "group": "pose",
+   "file": "sheets/mosh_pose_06_shrugging__v2_s84459767.png",
+   "sha256": "4a053f567c30fe180d529c21a205e453b3da2d3274f24fb9260649c5a2cf6690",
+   "caption": "LEmosh, full body, shrugging, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 84459767 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "pose_07_facepalming",
+   "group": "pose",
+   "file": "sheets/mosh_pose_07_facepalming__v2_s2110783973.png",
+   "sha256": "66276b5bd67f901397bd559c23f924da77230d2496e3ac5641c0243837ec7b82",
+   "caption": "LEmosh, full body, facepalming, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 2110783973 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "pose_08_carrying",
+   "group": "pose",
+   "file": "sheets/mosh_pose_08_carrying__v2_s109693668.png",
+   "sha256": "5ee0a8b015172b282bdd90bf75af8dbaa66dead3a9564372c35d26b75966fde8",
+   "caption": "LEmosh, full body, carrying a box, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 109693668 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "pose_09_sitting",
+   "group": "pose",
+   "file": "sheets/mosh_pose_09_sitting_s1809575602__pn.png",
+   "sha256": "fd49219f8c345d21fbc0611c762bf112a0a225b25a88b331a2e603988aa694b8",
+   "caption": "LEmosh, full body, sitting on a chair, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1809575602 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png + garment colour normalisation (palette_norm.jsonl)"
+  },
+  {
+   "view": "pose_10_lying",
+   "group": "pose",
+   "file": "sheets/mosh_pose_10_lying__v2_s810083012__pn.png",
+   "sha256": "91cdf46a1c622f9bf8637b87415fb0cd07a2bac907ba804f459ad8beaa6c74c0",
+   "caption": "LEmosh, full body, lying on the floor, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 810083012 steps 20 cfg 2.5 denoise 1.0 src mosh_land_ref.png + garment colour normalisation (palette_norm.jsonl)"
+  },
+  {
+   "view": "pose_11_celebrating",
+   "group": "pose",
+   "file": "sheets/mosh_pose_11_celebrating_s1764634037.png",
+   "sha256": "23622e0bd11c0b6347d9ba0b81c60846bfb0cbe2d79ff919498af39be96cfa06",
+   "caption": "LEmosh, full body, celebrating with both arms up, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1764634037 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "hands",
+   "group": "hands",
+   "file": "sheets/mosh_hands__v2_s1014737698.png",
+   "sha256": "0e06f1687b6f2892a83795638a71f9a385c4286e48dc3bd7ca2e61e24bfea33f",
+   "caption": "LEmosh, close-up of both hands, open palm and fist, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1014737698 steps 20 cfg 2.5 denoise 1.0 src mosh_c012_s1632937091.png"
+  },
+  {
+   "view": "mouth_closed",
+   "group": "mouth",
+   "file": "sheets/mosh_mouth_closed__v2_s225846899.png",
+   "sha256": "27ccf404d13e1fec2875b3d1d4bdaa0111eda6699da44024bb6ca10ad2abc5bc",
+   "caption": "LEmosh, head and shoulders, mouth closed, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 225846899 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "mouth_A-open",
+   "group": "mouth",
+   "file": "sheets/mosh_mouth_A-open__v2_s137645066.png",
+   "sha256": "5712dbbe01317e0191960cd76fedd5c18c708394da4ed9deddcf065ca3b37a3d",
+   "caption": "LEmosh, head and shoulders, mouth open wide, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 137645066 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "mouth_E-wide",
+   "group": "mouth",
+   "file": "sheets/mosh_mouth_E-wide__v2_s323175109.png",
+   "sha256": "6f63696ffc784847dffd6374ca51eca46c4295c03978e82be17978bd8dd072e1",
+   "caption": "LEmosh, head and shoulders, wide grin showing teeth, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 323175109 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "mouth_O-round",
+   "group": "mouth",
+   "file": "sheets/mosh_mouth_O-round__v2_s552649512.png",
+   "sha256": "99c05869cfc1faeeb67db18729a455ab812e9b4cdd355b1785b0fc9001527b53",
+   "caption": "LEmosh, head and shoulders, small round open mouth, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 552649512 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "mouth_M-pressed",
+   "group": "mouth",
+   "file": "sheets/mosh_mouth_M-pressed__v2_s927945051.png",
+   "sha256": "fff58cd3de3d68d87c32a5bb27fbe0709d9d7e9d6fe0722681e438c17e39ce89",
+   "caption": "LEmosh, head and shoulders, lips pressed together, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 927945051 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "mouth_F-teeth",
+   "group": "mouth",
+   "file": "sheets/mosh_mouth_F-teeth__v2_s696018736.png",
+   "sha256": "3d9ebf0daf6f30ac4de995f939f42b869810c0492f93f3723d89f00571e34db3",
+   "caption": "LEmosh, head and shoulders, upper teeth on the lower lip, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 696018736 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "mouth_L-tongue",
+   "group": "mouth",
+   "file": "sheets/mosh_mouth_L-tongue__v2_s1441580517.png",
+   "sha256": "eab66df48a6ffccfea00719991cb0fb59c0c7da272ca21c55065fb63b8fe3aa3",
+   "caption": "LEmosh, head and shoulders, tongue raised behind the upper teeth, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1441580517 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  },
+  {
+   "view": "mouth_rest-smile",
+   "group": "mouth",
+   "file": "sheets/mosh_mouth_rest-smile__v2_s2108917214.png",
+   "sha256": "882d4d3dd44ddfc34f1ea0f557d6880e4f201bff30cad461867e79fab0ed5a60",
+   "caption": "LEmosh, head and shoulders, gentle closed smile, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 2108917214 steps 20 cfg 2.5 denoise 0.8 src mosh_head_ref.png"
+  }
+ ]
+}

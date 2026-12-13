@@ -1,0 +1,62 @@
+{
+ "who": "hollis",
+ "status": "DRAFT v1.0 rev 2 - measured, not frozen, awaiting user approval",
+ "title": "Hollis - the Planner (cat, 29, she/her)",
+ "one_liner": "Lease Enemies, Channel A  |  shape language: verticals and triangles",
+ "source": "hollis/master_nostripes/hollis_c036_nostripes_s360718911.png",
+ "source_sha256": "5515dab695b4c4158914f58ab66f0206ce7b5a483d51aef5a20bc5a88a3ba9df",
+ "method": "Rev 2, 1 Dec 2026, after the user chose 'no stripes'. Fur and the pink accent are measured on the stripe-free master with explicit region + Lab-range masks (the same method as rev 1, tools/palette_regions.py). Cardigan, shirt, trousers and eye colour keep the values measured on the user's approved pick; the master matches the pick's cardigan to dE 0.8. Garment hexes are key-light tones (tools/palette_check.py v2).",
+ "colours": [
+  {
+   "id": "fur",
+   "name": "Oatmeal fur",
+   "hex": "#D3B289",
+   "role": "one even tone on the face, outer ears, neck, hands, feet and tail: no stripes, spots, rings or patches"
+  },
+  {
+   "id": "cardigan",
+   "name": "Forest green",
+   "hex": "#4C7049",
+   "shade": "#2E4430",
+   "role": "open-front cardigan (key-light tone; shade is derived)"
+  },
+  {
+   "id": "shirt",
+   "name": "Warm white",
+   "hex": "#F7F0E7",
+   "role": "collared shirt"
+  },
+  {
+   "id": "trousers",
+   "name": "Ink black",
+   "hex": "#20211C",
+   "role": "trousers"
+  },
+  {
+   "id": "eyes",
+   "name": "Lime green",
+   "hex": "#A5B868",
+   "role": "irises (lime, not pale or grey)"
+  }
+ ],
+ "accents": [
+  {
+   "id": "pink",
+   "name": "Blush pink",
+   "hex": "#E3A18C",
+   "role": "nose and inner ears: a tint of the fur, under 2% of the figure (key-light tone)"
+  }
+ ],
+ "landmarks": {
+  "skull top": 0.0343,
+  "eye line": 0.0798,
+  "chin": 0.1358,
+  "shoulder": 0.2085,
+  "waist": 0.3919,
+  "hem": 0.606,
+  "leg split": 0.6095
+ },
+ "approved_pick": "hollis/approved_pick/hollis_c036_s1250669528.png",
+ "approved_pick_sha256": "68878f0e40e44a2bd8ac7cbf79bae02578b2ae154f806bc91e328d583011522c",
+ "landmarks_status": "STALE: measured on the rev-1 (tabby) front view; re-measure on the selected rev-2 front view (measure_proportions.py --write)"
+}

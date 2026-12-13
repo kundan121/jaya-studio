@@ -1,0 +1,16 @@
+{
+ "turn_front": {
+  "hollis_w_over_h": 0.432,
+  "mosh_w_over_h": 0.715,
+  "hollis_fill": 0.46,
+  "mosh_fill": 0.614,
+  "iou_same_height": 0.409
+ },
+ "turn_34": {
+  "hollis_w_over_h": 0.409,
+  "mosh_w_over_h": 0.772,
+  "hollis_fill": 0.433,
+  "mosh_fill": 0.585,
+  "iou_same_height": 0.345
+ }
+}

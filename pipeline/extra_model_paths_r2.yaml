@@ -1,0 +1,23 @@
+# JAY-83: model paths for the round-2 test servers only (8191/8192). Same studio folders as extra_model_paths.yaml,
+# plus the owner-approved test folder on C:\work (card f0afafb6, 8 Dec 2026). The shared servers keep extra_model_paths.yaml.
+studio:
+  base_path: D:/studio_media/models/
+  checkpoints: checkpoints
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  clip: text_encoders
+  vae: vae
+  loras: loras
+  upscale_models: upscale_models
+  clip_vision: clip_vision
+  frame_interpolation: frame_interpolation
+  latent_upscale_models: latent_upscale_models   # LTX upscaler moved here 9 Dec (JAY-9)
+r2_test:
+  base_path: C:/work/studio_media_r2/models/
+  checkpoints: checkpoints
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  clip: text_encoders
+  vae: vae
+  loras: loras
+  latent_upscale_models: latent_upscale_models

@@ -1,0 +1,2 @@
+# JAY-9 11 Dec: round 3 of the two-character keyframe: round-2 settings (Hollis LoRA 1.0 + cardigan line), 4 new seeds.
+& 'D:\youtube_channel\pipeline\lora\kf_two_chain.ps1' --seeds '700306,700307,700308,700309' --hs 1.0 --extra 'Her cardigan is the same evenly lit mid forest green as in image 1, not darkened or yellowed by the warm hallway light.'

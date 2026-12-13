@@ -1,0 +1,227 @@
+{
+ "turn_front": {
+  "p1": "hollis_turn_front_s1847018330.png",
+  "a": "hollis_turn_front__v2_s183277328.png",
+  "b": "hollis_turn_front__v2_s89796454.png"
+ },
+ "turn_34": {
+  "p1": "hollis_turn_34_s1535523137.png",
+  "r1": "hollis_turn_34__rr1_s103677984.png",
+  "r2": "hollis_turn_34__rr2_s2029337327.png",
+  "r3": "hollis_turn_34__rr3_s1953113767.png",
+  "a": "hollis_turn_34__v2_s327504151.png",
+  "b": "hollis_turn_34__v2_s430266070.png"
+ },
+ "turn_side": {
+  "p1": "hollis_turn_side_s1464733334.png",
+  "r1": "hollis_turn_side__rr1_s1599864237.png",
+  "r2": "hollis_turn_side__rr2_s812663967.png",
+  "r3": "hollis_turn_side__rr3_s1130855749.png",
+  "a": "hollis_turn_side__v2_s353944420.png",
+  "b": "hollis_turn_side__v2_s215823790.png"
+ },
+ "turn_back": {
+  "p1": "hollis_turn_back_s1661840646.png",
+  "r1": "hollis_turn_back__rr1_s507785427.png",
+  "r2": "hollis_turn_back__rr2_s1451497622.png",
+  "r3": "hollis_turn_back__rr3_s859583163.png",
+  "a": "hollis_turn_back__v2_s1323310585.png",
+  "b": "hollis_turn_back__v2_s89354299.png"
+ },
+ "expr_00_happy": {
+  "p1": "hollis_expr_00_happy_s2058751046.png",
+  "a": "hollis_expr_00_happy__v2_s1805745780.png"
+ },
+ "expr_01_sad": {
+  "p1": "hollis_expr_01_sad_s120358957.png",
+  "a": "hollis_expr_01_sad__v2_s2142781337.png",
+  "b": "hollis_expr_01_sad__v2_s1231510776.png",
+  "c": "hollis_expr_01_sad__v2_s1579954583.png",
+  "d": "hollis_expr_01_sad__v2_s684341910.png"
+ },
+ "expr_02_angry": {
+  "p1": "hollis_expr_02_angry_s1197646765.png",
+  "r1": "hollis_expr_02_angry__rr1_s1615968322.png",
+  "r2": "hollis_expr_02_angry__rr2_s500776787.png",
+  "r3": "hollis_expr_02_angry__rr3_s1610985670.png",
+  "a": "hollis_expr_02_angry__v2_s684917274.png"
+ },
+ "expr_03_surprised": {
+  "p1": "hollis_expr_03_surprised_s1737741149.png",
+  "r1": "hollis_expr_03_surprised__rr1_s1393909188.png",
+  "r2": "hollis_expr_03_surprised__rr2_s177444966.png",
+  "r3": "hollis_expr_03_surprised__rr3_s1638841516.png",
+  "a": "hollis_expr_03_surprised__v2_s1411116119.png",
+  "b": "hollis_expr_03_surprised__v2_s1009593809.png"
+ },
+ "expr_04_scared": {
+  "p1": "hollis_expr_04_scared_s844196507.png",
+  "a": "hollis_expr_04_scared__v2_s717986857.png"
+ },
+ "expr_05_smug": {
+  "p1": "hollis_expr_05_smug_s2080887729.png",
+  "a": "hollis_expr_05_smug__v2_s41279981.png"
+ },
+ "expr_06_embarrassed": {
+  "p1": "hollis_expr_06_embarrassed_s118263426.png",
+  "a": "hollis_expr_06_embarrassed__v2_s1235158536.png",
+  "b": "hollis_expr_06_embarrassed__v2_s166330190.png",
+  "c": "hollis_expr_06_embarrassed__v2_s1338312151.png"
+ },
+ "expr_07_bored": {
+  "p1": "hollis_expr_07_bored_s1862109889.png",
+  "a": "hollis_expr_07_bored__v2_s605439426.png"
+ },
+ "expr_08_sleepy": {
+  "p1": "hollis_expr_08_sleepy_s822417255.png",
+  "r1": "hollis_expr_08_sleepy__rr1_s1674283133.png",
+  "r2": "hollis_expr_08_sleepy__rr2_s2013159447.png",
+  "r3": "hollis_expr_08_sleepy__rr3_s306392590.png",
+  "a": "hollis_expr_08_sleepy__v2_s1283454713.png",
+  "b": "hollis_expr_08_sleepy__v2_s419523278.png",
+  "c": "hollis_expr_08_sleepy__v2_s179511419.png"
+ },
+ "expr_09_excited": {
+  "p1": "hollis_expr_09_excited_s1383052042.png",
+  "a": "hollis_expr_09_excited__v2_s1591813712.png"
+ },
+ "expr_10_confused": {
+  "p1": "hollis_expr_10_confused_s1494050090.png",
+  "a": "hollis_expr_10_confused__v2_s420452958.png"
+ },
+ "expr_11_disgusted": {
+  "p1": "hollis_expr_11_disgusted_s1130410679.png",
+  "a": "hollis_expr_11_disgusted__v2_s772907588.png"
+ },
+ "expr_12_determined": {
+  "p1": "hollis_expr_12_determined_s1571398486.png",
+  "a": "hollis_expr_12_determined__v2_s326298776.png",
+  "b": "hollis_expr_12_determined__v2_s48983756.png",
+  "c": "hollis_expr_12_determined__v2_s989959875.png"
+ },
+ "expr_13_smirking": {
+  "p1": "hollis_expr_13_smirking_s2038550512.png",
+  "a": "hollis_expr_13_smirking__v2_s1375322231.png"
+ },
+ "expr_14_crying": {
+  "p1": "hollis_expr_14_crying_s1064292889.png",
+  "a": "hollis_expr_14_crying__v2_s445846554.png"
+ },
+ "expr_15_laughing": {
+  "p1": "hollis_expr_15_laughing_s1227528986.png",
+  "a": "hollis_expr_15_laughing__v2_s318826242.png"
+ },
+ "pose_00_running": {
+  "p1": "hollis_pose_00_running_s495204218.png",
+  "a": "hollis_pose_00_running__v2_s349623373.png",
+  "b": "hollis_pose_00_running__v2_s475491934.png"
+ },
+ "pose_01_jumping": {
+  "p1": "hollis_pose_01_jumping_s787093300.png"
+ },
+ "pose_02_falling": {
+  "p1": "hollis_pose_02_falling_s1151647999.png",
+  "a": "hollis_pose_02_falling__v2_s1951639726.png",
+  "b": "hollis_pose_02_falling__v2_s1685865500.png"
+ },
+ "pose_03_slipping": {
+  "p1": "hollis_pose_03_slipping_s532251446.png",
+  "a": "hollis_pose_03_slipping__v2_s59680869.png",
+  "b": "hollis_pose_03_slipping__v2_s1661575364.png"
+ },
+ "pose_04_sneaking": {
+  "p1": "hollis_pose_04_sneaking_s1978802340.png"
+ },
+ "pose_05_pointing": {
+  "p1": "hollis_pose_05_pointing_s1182471878.png",
+  "a": "hollis_pose_05_pointing__v2_s771497566.png",
+  "b": "hollis_pose_05_pointing__v2_s1613459755.png"
+ },
+ "pose_06_shrugging": {
+  "p1": "hollis_pose_06_shrugging_s1443499059.png",
+  "a": "hollis_pose_06_shrugging__v2_s1525596956.png",
+  "b": "hollis_pose_06_shrugging__v2_s367744242.png",
+  "c": "hollis_pose_06_shrugging__v2_s1248304123.png",
+  "d": "hollis_pose_06_shrugging__v2_s275881738.png"
+ },
+ "pose_07_facepalming": {
+  "p1": "hollis_pose_07_facepalming_s1768912246.png",
+  "a": "hollis_pose_07_facepalming__v2_s984094485.png",
+  "b": "hollis_pose_07_facepalming__v2_s203781125.png"
+ },
+ "pose_08_carrying": {
+  "p1": "hollis_pose_08_carrying_s369217654.png",
+  "a": "hollis_pose_08_carrying__v2_s163794572.png",
+  "b": "hollis_pose_08_carrying__v2_s104710400.png"
+ },
+ "pose_09_sitting": {
+  "p1": "hollis_pose_09_sitting_s1704194951.png",
+  "a": "hollis_pose_09_sitting__v2_s1154724389.png",
+  "b": "hollis_pose_09_sitting__v2_s2041241456.png"
+ },
+ "pose_10_lying": {
+  "p1": "hollis_pose_10_lying_s1654065445.png",
+  "a": "hollis_pose_10_lying__v2_s340152383.png",
+  "b": "hollis_pose_10_lying__v2_s1381507922.png",
+  "n1": "hollis_pose_10_lying__v2_s340152383__pn.png"
+ },
+ "pose_11_celebrating": {
+  "p1": "hollis_pose_11_celebrating_s732637480.png",
+  "a": "hollis_pose_11_celebrating__v2_s1401483823.png",
+  "b": "hollis_pose_11_celebrating__v2_s1005893352.png"
+ },
+ "hands": {
+  "p1": "hollis_hands_s1190696325.png",
+  "a": "hollis_hands__v2_s377626227.png",
+  "b": "hollis_hands__v2_s1379815044.png"
+ },
+ "mouth_closed": {
+  "p1": "hollis_mouth_closed_s1721326146.png",
+  "r1": "hollis_mouth_closed__rr1_s503775030.png",
+  "r2": "hollis_mouth_closed__rr2_s112948884.png",
+  "r3": "hollis_mouth_closed__rr3_s78298619.png",
+  "a": "hollis_mouth_closed__v2_s1995123383.png"
+ },
+ "mouth_A-open": {
+  "p1": "hollis_mouth_A-open_s1417806575.png",
+  "r1": "hollis_mouth_A-open__rr1_s318226140.png",
+  "r2": "hollis_mouth_A-open__rr2_s1953272547.png",
+  "r3": "hollis_mouth_A-open__rr3_s336195112.png",
+  "a": "hollis_mouth_A-open__v2_s53949565.png"
+ },
+ "mouth_E-wide": {
+  "p1": "hollis_mouth_E-wide_s1525753677.png",
+  "r1": "hollis_mouth_E-wide__rr1_s1268119652.png",
+  "r2": "hollis_mouth_E-wide__rr2_s246409754.png",
+  "r3": "hollis_mouth_E-wide__rr3_s210137722.png",
+  "a": "hollis_mouth_E-wide__v2_s1983605757.png"
+ },
+ "mouth_O-round": {
+  "p1": "hollis_mouth_O-round_s337290634.png",
+  "a": "hollis_mouth_O-round__v2_s2050377143.png",
+  "b": "hollis_mouth_O-round__v2_s1077878503.png"
+ },
+ "mouth_M-pressed": {
+  "p1": "hollis_mouth_M-pressed_s237141710.png",
+  "r1": "hollis_mouth_M-pressed__rr1_s1198490620.png",
+  "r2": "hollis_mouth_M-pressed__rr2_s1010420072.png",
+  "r3": "hollis_mouth_M-pressed__rr3_s1738624134.png",
+  "a": "hollis_mouth_M-pressed__v2_s486642014.png"
+ },
+ "mouth_F-teeth": {
+  "p1": "hollis_mouth_F-teeth_s1793098570.png",
+  "a": "hollis_mouth_F-teeth__v2_s868670061.png"
+ },
+ "mouth_L-tongue": {
+  "p1": "hollis_mouth_L-tongue_s356218330.png",
+  "r1": "hollis_mouth_L-tongue__rr1_s396413498.png",
+  "r2": "hollis_mouth_L-tongue__rr2_s2055097604.png",
+  "r3": "hollis_mouth_L-tongue__rr3_s2024257228.png",
+  "a": "hollis_mouth_L-tongue__v2_s1450683585.png",
+  "b": "hollis_mouth_L-tongue__v2_s1888280316.png"
+ },
+ "mouth_rest-smile": {
+  "p1": "hollis_mouth_rest-smile_s1192632734.png",
+  "a": "hollis_mouth_rest-smile__v2_s91210469.png"
+ }
+}

@@ -1,0 +1,4 @@
+﻿# JAY-9 11 Dec: finish the halo-fix QA with parallel workers: k403 video re-score, then the 4 integrate-pass keyframes.
+& 'D:\youtube_channel\pipeline\model_refresh\score_parallel.ps1' -Root 'D:\studio_media\tmp\kfqa\vframes_k403' -Glob 'v3*' -Out 'D:\studio_media\logs\lora\v3k403b_scores.jsonl' -Prefix 'JAY9V3K403B' -N 3
+& 'D:\youtube_channel\pipeline\model_refresh\score_parallel.ps1' -Root 'D:\studio_media\tmp\kfqa' -Glob 'v3_halo' -Out 'D:\studio_media\logs\lora\kf_scores_halo.jsonl' -Prefix 'KFQA' -N 3
+"$(Get-Date -Format s) ALL DONE (parallel)" | Out-File -Append -Encoding utf8 'D:\studio_media\logs\lora\halo_fix.log'

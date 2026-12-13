@@ -1,0 +1,17 @@
+{
+  "check_failures": 0,
+  "last_check_at": "2026-12-13T19:30:10.196871+00:00",
+  "last_mode": "hourly",
+  "last_verdict": "STALLED",
+  "notified": {
+    "at": "2026-12-13T13:00:10.328995+00:00",
+    "commentId": "67115961-e122-4df3-b44b-3f38a6eff096",
+    "items": [
+      "JAY-102:card:ad350d62",
+      "JAY-144:review"
+    ]
+  },
+  "stalled_acked": {
+    "agent:CEO:is": "2026-12-06T20:32:26.482483+00:00"
+  }
+}

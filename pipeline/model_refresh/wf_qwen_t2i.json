@@ -1,0 +1,16 @@
+{
+ "1": {"class_type": "UNETLoader", "inputs": {"unet_name": "qwen_image_fp8_e4m3fn.safetensors", "weight_dtype": "default"}},
+ "2": {"class_type": "CLIPLoader", "inputs": {"clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors", "type": "qwen_image"}},
+ "3": {"class_type": "VAELoader", "inputs": {"vae_name": "qwen_image_vae.safetensors"}},
+ "20": {"class_type": "SelectModelDevice", "inputs": {"model": ["1", 0], "device": "default"}},
+ "21": {"class_type": "SelectCLIPDevice", "inputs": {"clip": ["2", 0], "device": "default"}},
+ "22": {"class_type": "SelectVAEDevice", "inputs": {"vae": ["3", 0], "device": "default"}},
+ "23": {"class_type": "MultiGPU_WorkUnits", "inputs": {"model": ["4", 0], "max_gpus": 1}},
+ "4": {"class_type": "ModelSamplingAuraFlow", "inputs": {"model": ["20", 0], "shift": 3.1}},
+ "5": {"class_type": "CLIPTextEncode", "inputs": {"text": "LEhollis, an anthropomorphic tabby cat woman, 29, tall and slim with an upright posture, warm oatmeal-tan fur with soft brown tabby markings on the head only: three short stripes in the middle of the forehead, a small spot above each eye, two thin stripes on each cheek, brown rims on the ears, a few stripes on the nape, large lime-green eyes with a thin black eyeliner wing, tall pointed ears with blush-pink inner ears, a long slender tail with brown rings and a long dark brown tip, wearing a warm-white collared shirt under an oversized forest-green open-front cardigan with ribbed cuffs and hem, ink-black trousers, smooth plain tan hands, bare plain tan feet, painterly 2D feature-animation style, soft lighting. Full body, standing in a small rented apartment hallway, holding an envelope, looking annoyed.", "clip": ["21", 0]}},
+ "6": {"class_type": "CLIPTextEncode", "inputs": {"text": "stripes on the body, striped arms, striped hands, striped feet, spots on the body, white bib, tuxedo markings, ginger fur, grey fur, plain tail, extra eyes, patterned clothing, buttons, logos, text, letters, jewellery, glasses, shoes, socks, extra fingers, different outfit, different colours, oversaturated, neon, 3D render, photo, blurry", "clip": ["21", 0]}},
+ "7": {"class_type": "EmptySD3LatentImage", "inputs": {"width": 1664, "height": 928, "batch_size": 1}},
+ "8": {"class_type": "KSampler", "inputs": {"model": ["23", 0], "seed": 620001, "steps": 40, "cfg": 4.0, "sampler_name": "euler", "scheduler": "simple", "positive": ["5", 0], "negative": ["6", 0], "latent_image": ["7", 0], "denoise": 1.0}},
+ "9": {"class_type": "VAEDecode", "inputs": {"samples": ["8", 0], "vae": ["22", 0]}},
+ "10": {"class_type": "SaveImage", "inputs": {"images": ["9", 0], "filename_prefix": "jay62/qwen_t2i"}}
+}

@@ -1,0 +1,33 @@
+{
+ "lead": "mosh",
+ "status": "v1.0: checked against the frozen Bible section 8 (JAY-6 character-bible-mosh rev 5, owner card 59413413 on JAY-74) on 8 Dec 2026. M-M3b scope widened to 'whenever the end of the tail is in frame' as v1.0 markings item 3 says; finger counts stay on the contact sheet (Art Director, JAY-53).",
+ "source": "JAY-53 document one-detail-questions rev 3 (rev 1 checked by the Art Director, comment 747dc96d; M-M2a wording and framing overrides per comment f5f7d394, 7 Dec 2026); M-M3b v1.0 scope, JAY-9, 8 Dec 2026 (eval vlm_eval_1dfr_20261208_000056.jsonl: pos_mosh check 6 32/32 pass)",
+ "bible_qa_md": "D:\\youtube_channel\\characters\\mosh\\bible_draft\\50_qa.md",
+ "rules": "Each question: yes | no | not_visible (counts: a number | not_visible). A Bible item passes when every one of its questions is yes or not_visible; count ranges are applied in code.",
+ "check5": [
+  {"id": "M-O1a", "item": "O1", "q": "Is the hoodie a muted mustard, not bright or neon yellow?", "nv": "the hoodie is out of frame"},
+  {"id": "M-O1b", "item": "O1", "q": "Is the hood down (not over his head)?", "nv": "the head and the top of the hoodie are both out of frame"},
+  {"id": "M-O2a", "item": "O2", "q": "Is grey forearm fur visible between the end of the sleeve and the dark paw?", "nv": "both forearms are out of frame or hidden", "review_if_not_upright": true, "frame_regions": ["forearms"], "pixel_check": {"method": "forearm_pixel.py (measured; the vision model gives arm boxes only)", "adopted": "Art Director, JAY-231 comment 41456648, 13 Dec 2026", "status": "PROVISIONAL thresholds: review after 200 more production frames", "thresholds": {"min_step_L": 14.0, "fur_max_dE": 10.0, "paw_max_dE": 15.0, "dE": "shade"}, "bible_hex": {"forearm_fur": "#967B6A", "paw": "#312421"}, "raised_review": true, "version": "forearm_pixel v3 (13 Dec 2026): (b) raised-arm REVIEW rule, paw-above-cuff gate, step >= -5 guard; step < -5 -> REVIEW", "sha256": "be0e8e4dbc97ff44caa5f070cfa060a2c14aa75cf0f283a16fda4af3939deaa3", "validation": "JAY-9: v5 table comment 2debe402; v7 re-validation with rule (b) (forearm_eval_v7*.txt); v3 step < -5 -> REVIEW (Art Director JAY-9 4f0c10e1), v7 --reuse: only s620201/s620205 f64 moved FAIL -> REVIEW"}},
+  {"id": "M-O2d", "item": "O2", "q": "Do the hoodie sleeves cover his upper arms down to at least the forearm (pushed up to the forearm is fine), with no bare or furry upper arms?", "nv": "both upper arms are out of frame or hidden", "role": "advisory", "advisory_note": "UNRELIABLE: the vision model can't tell grey fur upper arms from sleeves (said yes on a short-sleeved v2d frame in every wording and crop tested, JAY-168 13 Dec 2026); sleeves are checked by eye on the 4x crops at keyframe review", "note_jay168": "Added as gating per Art Director comment fcc126fa (12 Dec 2026); made advisory per comment faa5362a (13 Dec 2026) after it failed its test (yes on both the defect and the good frame)"},
+  {"id": "M-O2b", "item": "O2", "q": "Does the hoodie have a front pouch pocket?", "nv": "the front of the belly is not visible (back view, head close-ups)", "frame_regions": ["belly"]},
+  {"id": "M-O2c", "item": "O2", "q": "Does the hoodie have drawstrings at the neck?", "nv": "the front of the neck is not visible"},
+  {"id": "M-O3a", "item": "O3", "q": "Is the hoodie free of logos and text?", "nv": "the hoodie is out of frame"},
+  {"id": "M-O3b", "item": "O3", "q": "Is the hoodie free of print and pattern?", "nv": "the hoodie is out of frame"},
+  {"id": "M-O3c", "item": "O3", "q": "Is the hoodie free of a zip?", "nv": "the front of the hoodie is not visible"},
+  {"id": "M-O4a", "item": "O4", "q": "Is he without trousers or shorts (bare fur legs under the hoodie)?", "nv": "the legs are out of frame", "frame_regions": ["legs"]},
+  {"id": "M-O4b", "item": "O4", "q": "Is he without shoes and socks?", "nv": "both feet are out of frame or hidden", "frame_regions": ["feet"]},
+  {"id": "M-O5", "item": "O5", "q": "Are the visible paws (hands and feet) dark brown-black, not pink or tan?", "nv": "no paw is in frame", "frame_regions": ["hands", "feet"]}
+ ],
+ "check6": [
+  {"id": "M-M1a", "item": "M1", "q": "Is there a black bandit mask across the eyes?", "nv": "the face is not visible (back view)"},
+  {"id": "M-M1b", "item": "M1", "q": "Is the mask the same on the left and the right side? A head turned to three-quarter makes the far side look smaller; that is not a difference.", "nv": "both sides of the face are not visible at once (side and back views)"},
+  {"id": "M-M1c", "item": "M1", "q": "Is the mask outlined in cream?", "nv": "the face is not visible"},
+  {"id": "M-M1d", "item": "M1", "q": "Is there a cream brow patch above each visible eye?", "nv": "no eye area is visible"},
+  {"id": "M-M2a", "item": "M2", "q": "Are the ears short with rounded tips and a cream rim (not tall and sharply pointed like a cat's ears)?", "nv": "both ears are out of frame"},
+  {"id": "M-M2b", "item": "M2", "q": "Does each visible ear have a cream rim?", "nv": "both ears are out of frame, or only the back of the ears shows"},
+  {"id": "M-M2c", "item": "M2", "q": "Are the ears free of scars and tears?", "nv": "both ears are out of frame"},
+  {"id": "M-M3a", "item": "M3", "q": "Is the whole tail visible, from where it leaves the body to the end?", "nv": null, "role": "condition"},
+  {"id": "M-M3b", "item": "M3", "q": "Is the very end of the tail dark brown-black?", "nv": "the end of the tail is out of frame or hidden", "frame_regions": ["tail"]},
+  {"id": "M-M3c", "item": "M3", "q": "Counting the dark tip, how many dark bands does the tail have?", "nv": "the whole tail is not visible", "type": "count", "range": [3, 5], "only_if": "M-M3a"}
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "source": "JAY-62 model-refresh document, owner card 520f2e42 (2026-12-07); JAY-83 round 2, owner card eb9ea434 on JAY-83 (2026-12-08); results in JAY-83 document model-refresh-r2 rev 5. Change only with owner approval.",
+ "keyframes_channel_A": {
+  "model": "Qwen-Image-Edit-2511",
+  "final": {
+   "unet": "qwen_image_edit_2511_bf16.safetensors",
+   "clip": "qwen_2.5_vl_7b.safetensors",
+   "clip_device": "gpu:1",
+   "vae_device": "gpu:1"
+  },
+  "draft": {
+   "unet": "qwen_image_edit_2511_fp8mixed.safetensors",
+   "clip": "qwen_2.5_vl_7b_fp8_scaled.safetensors"
+  },
+  "settings": {
+   "steps": 40,
+   "cfg": 4.0,
+   "shift": 3.1,
+   "cfgnorm": true,
+   "refs": "approved model-sheet views"
+  },
+  "rule": "render >= 2 seeds per edit and let Continuity QA pick"
+ },
+ "keyframes_hollis_full_body_alt": {
+  "model": "HiDream-O1-Image",
+  "ckpt": "hidream_o1_image_bf16.safetensors",
+  "settings": {
+   "steps": 40,
+   "cfg": 5.0,
+   "sampler": "dpmpp_2m_sde_gpu",
+   "noise_scale": 8.0
+  },
+  "rule": "Hollis only; fails Mosh hoodie colour"
+ },
+ "images_prompt_only": {
+  "model": "Qwen-Image-2512",
+  "unet": "qwen_image_2512_fp8_e4m3fn.safetensors",
+  "clip": "qwen_2.5_vl_7b.safetensors",
+  "settings": {
+   "steps": 50,
+   "cfg": 4.0
+  },
+  "rule": "backgrounds/props only, never a lead character"
+ },
+ "props_with_readable_text": {
+  "model": "SenseNova-U1.6-8B-MoT (Apache-2.0)",
+  "ckpt": "sensenova_u1.6_8b_mot_bf16.safetensors",
+  "lora_fast": "sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors",
+  "graph": "pipeline\\model_refresh\\image_tests_r2.py sensenova()",
+  "rule": "props and signs with readable text ONLY; never a lead character (fails the Bibles)",
+  "source": "owner card eb9ea434 on JAY-83 (2026-12-08); results in JAY-83 document model-refresh-r2 rev 5"
+ },
+ "i2v_and_flf2v": {
+  "model": "LTX-2.5 22B distilled (int8-convrot), native ComfyUI nodes",
+  "unet": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+  "clip": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors (CLIPLoader type ltxv)",
+  "vae": "ltx-2.5-video-vae-bf16.safetensors",
+  "audio_vae": "ltx-2.5-audio-vae-bf16.safetensors",
+  "latent_upscaler": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+  "weights_folder": "D:\\studio_media\\models (copied from C:\\work and sha256-verified, JAY-83)",
+  "settings": {
+   "size": "1280x704 (sizes divisible by 32)",
+   "frames": "121 at 24 fps (8n+1)",
+   "stages": "half size -> x2 latent upscale -> refine",
+   "guider": "LTXVDualCFGGuider video_cfg 1.0 audio_cfg 1.0",
+   "stage1_sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+   "stage2_sigmas": "0.85, 0.7250, 0.4219, 0.0",
+   "sampler": "euler_ancestral",
+   "i2v_strength_stage1": 0.7,
+   "attention": "no sage (not tested with LTX)"
+  },
+  "graph": "pipeline\\model_refresh\\video_tests_r2.py ltx_i2v / ltx_flf2v, mode distilled",
+  "gpus": "one clip per card (two lanes); CFG split is slower; peak 23.8 GB",
+  "licence": "LTX-2.x Community Licence accepted by the owner 2026-12-08: free while annual revenue < US$10M; disclose AI content where required",
+  "rule": "render >= 2 seeds per shot and let Continuity QA pick; two-character shots do not pass yet (need JAY-9 LoRAs)",
+  "source": "owner card eb9ea434 on JAY-83 (2026-12-08); results in JAY-83 document model-refresh-r2 rev 5"
+ },
+ "i2v_fallback_wan": {
+  "model": "Wan 2.2 I2V A14B (Q8_0 GGUF experts)",
+  "high": "Wan2.2-I2V-A14B-HighNoise-Q8_0.gguf",
+  "low": "Wan2.2-I2V-A14B-LowNoise-Q8_0.gguf",
+  "loader": "UnetLoaderGGUF (ComfyUI-GGUF 6ea2651)",
+  "weights_folder": "D:\\studio_media\\models\\diffusion_models (copied from C:\\work and sha256-verified, JAY-83)",
+  "clip": "umt5_xxl_fp16.safetensors",
+  "vae": "wan_2.1_vae.safetensors",
+  "clip_device": "gpu:1",
+  "vae_device": "gpu:1",
+  "settings": {
+   "steps": 20,
+   "split": 10,
+   "cfg": 3.5,
+   "shift": 8.0
+  },
+  "fp16_kept_on_disk": {
+   "high": "wan2.2_i2v_high_noise_14B_fp16.safetensors",
+   "low": "wan2.2_i2v_low_noise_14B_fp16.safetensors"
+  },
+  "source": "Owner decision \"Keep Q8 (about 15 GB)\" on JAY-2, 8 Dec 2026 (05:02 UTC); replaces the fp16 experts approved on card 520f2e42 (JAY-62) because each fp16 expert (27.3 GB) does not fit a 24 GB card and streamed from RAM (68 min per 720p clip). Q8 vs fp16 720p check in model-refresh-r2 (JAY-83). fp16 files kept on disk; removing them needs owner approval. Sage + two lanes: owner card eb9ea434 on JAY-83 (2026-12-08); results in JAY-83 document model-refresh-r2 rev 5.",
+  "attention": "sage attention on (quality-neutral, 70 -> 50 min per 720p clip); one clip per card, no CFG split",
+  "role": "fallback for shots LTX-2.5 gets wrong"
+ },
+ "two_characters_video": {
+  "method": "Qwen-Edit two-character keyframe (both sheets as refs) -> LTX-2.5 I2V (Wan Q8 fallback); no model passes QA yet without character LoRAs",
+  "fallback": "Bernini-R fp8 (wan2.2_bernini_r_*_fp8_scaled)"
+ },
+ "motion_transfer": {
+  "model": "Wan2.2-Animate-2",
+  "unet": "wan_animate_2_bf16.safetensors",
+  "clip_vision": "clip_vision_h.safetensors",
+  "settings": {
+   "steps": 20,
+   "cfg": 1.0,
+   "shift": 5.0
+  },
+  "rule": "letterbox the reference sheet to the output frame"
+ },
+ "frame_interpolation": {
+  "model": "RIFE 4.26",
+  "file": "rife_v4.26.safetensors",
+  "node": "FrameInterpolate",
+  "multiplier": 2
+ },
+ "keyframes_channels_BC_anime": {
+  "model": "MOSS-Image (OpenMOSS, Apache-2.0)",
+  "approved": "owner card b421b402, 2026-12-07",
+  "render": {
+   "unet": "moss_image_sft_bf16.safetensors",
+   "clip": "qwen3.5_9b_bf16.safetensors (CLIPLoader type moss_image)",
+   "vae": "flux2-vae_small.safetensors",
+   "latent": "EmptyFlux2LatentImage"
+  },
+  "settings": {
+   "steps": 40,
+   "cfg": 2.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "skip_layer_guidance": "SkipLayerGuidanceDiTSimple single_layers 22, start 0, end 0.5"
+  },
+  "lora_training": "character LoRAs on MOSS-Image-Base (text encoder frozen; ai-toolkit or diffusion-pipe); Base downloaded when training starts",
+  "rule": "official bases only: no community style LoRAs or Z-Anime in published shots; LoRAs stay private",
+  "backup": "Z-Image (base)",
+  "never": [
+   "sage attention (black image)",
+   "flux2-vae.safetensors (FLUX.2-dev licence)"
+  ]
+ },
+ "multi_gpu": {
+  "batches": "one take per card: start_servers.ps1 (8188 = card 0, 8189 = card 1)",
+  "single_urgent_shot": "CFG split on the dual server: start_dual.ps1 (8190) + MultiGPU_WorkUnits",
+  "never": [
+   "SelectModelDevice with Qwen-Image (black image)",
+   "sage attention with Z-Image / Z-Anime (black image)"
+  ],
+  "video": "one video clip per card (two lanes); no CFG split for LTX or Wan"
+ },
+ "final_upscale": {
+  "model": "RelayVSR x4 (Apache-2.0)",
+  "unet": "relayvsr_x4_int8_convrot.safetensors",
+  "vae": "relayvsr_flash_vae_x4_fp32.safetensors",
+  "graph": "pipeline\\model_refresh\\upscale_tests_r2.py relayvsr",
+  "not_used": "SeedVR2, LTX-2.5 Refine-Details (redraws faces)",
+  "source": "owner card eb9ea434 on JAY-83 (2026-12-08); results in JAY-83 document model-refresh-r2 rev 5"
+ },
+ "identity_metric": {
+  "model": "CLIP ViT-L-14",
+  "gate": 0.8,
+  "note": "owner kept 0.80 on owner card eb9ea434 on JAY-83 (2026-12-08); results in JAY-83 document model-refresh-r2 rev 5; DINOv3 tested, not adopted"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "turn_front": "hollis_turn_front__v2_s1521907574.png",
+ "turn_34": "hollis_turn_34__v2_s735104511.png",
+ "turn_side": "hollis_turn_side__v2_s1517973842.png",
+ "expr_00_happy": "hollis_expr_00_happy__v2_s1416954398.png",
+ "expr_01_sad": "hollis_expr_01_sad__v2_s1570736108.png",
+ "expr_02_angry": "hollis_expr_02_angry__v2_s1754562819.png",
+ "expr_04_scared": "hollis_expr_04_scared__v2_s1942081508.png",
+ "expr_05_smug": "hollis_expr_05_smug__v2_s326379869.png",
+ "expr_07_bored": "hollis_expr_07_bored__v2_s938789279.png",
+ "expr_09_excited": "hollis_expr_09_excited__v2_s841096846.png",
+ "expr_10_confused": "hollis_expr_10_confused__v2_s1523365819.png",
+ "expr_11_disgusted": "hollis_expr_11_disgusted__v2_s1844439346.png",
+ "expr_13_smirking": "hollis_expr_13_smirking__v2_s1837223722.png",
+ "expr_14_crying": "hollis_expr_14_crying__v2_s363449362.png",
+ "pose_00_running": "hollis_pose_00_running__v2_s1084402534.png",
+ "pose_01_jumping": "hollis_pose_01_jumping__v2_s1141453057.png",
+ "pose_02_falling": "hollis_pose_02_falling__v2_s263217922.png",
+ "pose_03_slipping": "hollis_pose_03_slipping__v2_s1890778809.png",
+ "pose_04_sneaking": "hollis_pose_04_sneaking__v2_s1759064249.png",
+ "pose_05_pointing": "hollis_pose_05_pointing__v2_s1575071217.png",
+ "pose_06_shrugging": "hollis_pose_06_shrugging__v2_s180082076.png",
+ "pose_07_facepalming": "hollis_pose_07_facepalming__v2_s1938881064.png",
+ "pose_08_carrying": "hollis_pose_08_carrying__v2_s411768128.png",
+ "pose_09_sitting": "hollis_pose_09_sitting__v2_s1003738572.png",
+ "pose_10_lying": "hollis_pose_10_lying__v2_s767103063.png",
+ "pose_11_celebrating": "hollis_pose_11_celebrating__v2_s981567572.png",
+ "mouth_closed": "hollis_mouth_closed__v2_s987581574.png",
+ "mouth_A-open": "hollis_mouth_A-open__v2_s1622390619.png",
+ "mouth_E-wide": "hollis_mouth_E-wide__v2_s1124929769.png",
+ "mouth_O-round": "hollis_mouth_O-round__v2_s1017995958.png",
+ "mouth_M-pressed": "hollis_mouth_M-pressed__v2_s858953195.png",
+ "mouth_F-teeth": "hollis_mouth_F-teeth__v2_s256061602.png",
+ "mouth_L-tongue": "hollis_mouth_L-tongue__v2_s1788807711.png",
+ "mouth_rest-smile": "hollis_mouth_rest-smile__v2_s1989512748.png",
+ "hands": "hollis_hands__v2_s983035374.png",
+ "_donts": [
+  [
+   "D:\\youtube_channel\\characters\\hollis\\_archive_v1_tabby\\sheets\\hollis_turn_front__v2_s89796454.png",
+   "Wrong: stripes, spots and tail rings. That is the old design, dropped on 1 Dec. The Story Bible says one plain fur tone, no markings"
+  ],
+  [
+   "D:\\youtube_channel\\characters\\hollis\\master_nostripes\\_rejected\\hollis_c036_nostripes_s1504181336.png",
+   "Wrong: pale grey-mint eyes (dE 17 from the lime). Her irises are lime green and must stay saturated"
+  ],
+  [
+   "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_pose_03_slipping__v2_s1934962291.png",
+   "Wrong: cardigan drifted to a bright, pale green (dE 16 from your approved pick). The cardigan colour is locked"
+  ],
+  [
+   "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_turn_back__v2_s415080134.png",
+   "Wrong: pink, human-looking feet. Her feet are the same plain tan as her fur"
+  ]
+ ],
+ "_dos": [
+  [
+   "turn_front",
+   "Right: front view, plain oatmeal fur with no markings, lime eyes, forest-green cardigan, bare feet"
+  ],
+  [
+   "expr_02_angry",
+   "Right: head and shoulders, same face, same colours, anger shown in the brows and eyes"
+  ],
+  [
+   "pose_03_slipping",
+   "Right: full body in frame, cardigan in spec, bare feet, no props"
+  ],
+  [
+   "pose_10_lying",
+   "Right: lying pose, whole body in frame, hands and feet plain tan"
+  ]
+ ],
+ "turn_back": "hollis_turn_back__v2_s1802774523__pn.png",
+ "expr_08_sleepy": "hollis_expr_08_sleepy__v2_s1961064984.png",
+ "expr_12_determined": "hollis_expr_12_determined__v2_s992329140.png",
+ "expr_03_surprised": "hollis_expr_03_surprised__v2_s1162939083.png",
+ "expr_06_embarrassed": "hollis_expr_06_embarrassed__v2_s96248771.png",
+ "expr_15_laughing": "hollis_expr_15_laughing__v2_s2003090182.png",
+ "_notes": "All 41 views are second-pass takes made from the stripe-free master (1 Dec 2026), so none of them shows a stripe, spot or tail ring. Expressions and mouth shapes start from the same head-and-shoulders crop, so framing and head size match. Poses start from the full-body source, with no props except a plain box and a chair. Five expressions were re-rolled after review (sleepy, determined, surprised, embarrassed, laughing) because the first take read as a different emotion or the cardigan had come out pale. One view is a garment-colour-corrected copy: the back view, because every back take had the cardigan too dark or too pale. Only the garment colour changed (the key-light tone was moved onto your approved pick), the original is kept and the change is logged in `sheets\\palette_norm.jsonl`. Takes that showed stripes, pale eyes, a drifted cardigan colour, pink human-looking feet or an added blush were rejected. The reasons are on sheet 5, and nothing was deleted."
+}

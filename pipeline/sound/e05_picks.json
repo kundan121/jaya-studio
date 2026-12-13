@@ -1,0 +1,378 @@
+{
+ "task": "JAY-78",
+ "for_task": "JAY-81",
+ "made": "2026-12-08",
+ "picks": {
+  "H01": {
+   "take": "H01_label_zip_click_s7902",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\H01_label_zip_click_s7902.wav",
+   "seconds": 0.5,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "H02": {
+   "take": "H02_hm_s7704",
+   "kind": "voice",
+   "path": "D:\\studio_media\\output\\jay78\\voice_final\\H02_hm_s7704.wav",
+   "seconds": 0.3,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "H03": {
+   "take": "H03_intake_hiss_s7902",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\H03_intake_hiss_s7902.wav",
+   "seconds": 0.373,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "H04": {
+   "take": "H04_teacup_clink_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\H04_teacup_clink_s7901.wav",
+   "seconds": 0.221,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "H05": {
+   "take": "H05_yowl_s7703",
+   "kind": "voice",
+   "path": "D:\\studio_media\\output\\jay78\\voice_final\\H05_yowl_s7703.wav",
+   "seconds": 1.3,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "H06": {
+   "take": "H06_tail_swish_x2_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\H06_tail_swish_x2_s7901.wav",
+   "seconds": 0.405,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "M01": {
+   "take": "M01_chitter_giggle_s7705",
+   "kind": "voice",
+   "path": "D:\\studio_media\\output\\jay78\\voice_final\\M01_chitter_giggle_s7705.wav",
+   "seconds": 1.6,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "M02": {
+   "take": "M02_big_crunch_s7902",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\M02_big_crunch_s7902.wav",
+   "seconds": 0.7,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "M03": {
+   "take": "M03_rummage_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\M03_rummage_s7901.wav",
+   "seconds": 2.285,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "M04": {
+   "take": "M04_hum_s7706",
+   "kind": "voice",
+   "path": "D:\\studio_media\\output\\jay78\\voice_final\\M04_hum_s7706.wav",
+   "seconds": 1.6,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "M05": {
+   "take": "M05_squeaky_gulp_s7903",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\M05_squeaky_gulp_s7903.wav",
+   "seconds": 0.427,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_belly_squeak": {
+   "take": "e05_belly_squeak_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_belly_squeak_s7901.wav",
+   "seconds": 1.0,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_bottle_clinks": {
+   "take": "e05_bottle_clinks_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_bottle_clinks_s7901.wav",
+   "seconds": 1.339,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_bottle_rattle": {
+   "take": "e05_bottle_rattle_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_bottle_rattle_s7901.wav",
+   "seconds": 0.267,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_cork_pop": {
+   "take": "e05_cork_pop_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_cork_pop_s7901.wav",
+   "seconds": 0.059,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_crank_squeak": {
+   "take": "e05_crank_squeak_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_crank_squeak_s7901.wav",
+   "seconds": 0.315,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_door_click": {
+   "take": "e05_door_click_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_door_click_s7901.wav",
+   "seconds": 1.0,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_door_creak": {
+   "take": "e05_door_creak_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_door_creak_s7901.wav",
+   "seconds": 1.637,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_door_shut_lock": {
+   "take": "e05_door_shut_lock_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_door_shut_lock_s7901.wav",
+   "seconds": 0.564,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_drip": {
+   "take": "e05_drip_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_drip_s7901.wav",
+   "seconds": 0.099,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_fabric_smooth": {
+   "take": "e05_fabric_smooth_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_fabric_smooth_s7901.wav",
+   "seconds": 2.0,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_floor_creaks": {
+   "take": "e05_floor_creaks_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_floor_creaks_s7901.wav",
+   "seconds": 2.0,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_floor_scrape": {
+   "take": "e05_floor_scrape_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_floor_scrape_s7901.wav",
+   "seconds": 1.5,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_frame_creak": {
+   "take": "e05_frame_creak_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_frame_creak_s7901.wav",
+   "seconds": 1.995,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_gurgle": {
+   "take": "e05_gurgle_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_gurgle_s7901.wav",
+   "seconds": 0.704,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_headset_click": {
+   "take": "e05_headset_click_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_headset_click_s7901.wav",
+   "seconds": 0.075,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_marker_scritch": {
+   "take": "e05_marker_scritch_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_marker_scritch_s7901.wav",
+   "seconds": 1.0,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_muffin_pluff": {
+   "take": "e05_muffin_pluff_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_muffin_pluff_s7901.wav",
+   "seconds": 0.232,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_muffin_whoosh": {
+   "take": "e05_muffin_whoosh_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_muffin_whoosh_s7901.wav",
+   "seconds": 0.493,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_paw_skid": {
+   "take": "e05_paw_skid_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_paw_skid_s7901.wav",
+   "seconds": 0.789,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_pipe_dunk": {
+   "take": "e05_pipe_dunk_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_pipe_dunk_s7901.wav",
+   "seconds": 0.864,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_pipe_knock_x1": {
+   "take": "e05_pipe_knock_x1_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_pipe_knock_x1_s7901.wav",
+   "seconds": 0.832,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_pipe_knock_x2": {
+   "take": "e05_pipe_knock_x2_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_pipe_knock_x2_s7901.wav",
+   "seconds": 0.219,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_pocket_rustle": {
+   "take": "e05_pocket_rustle_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_pocket_rustle_s7901.wav",
+   "seconds": 1.5,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_radiator_clank": {
+   "take": "e05_radiator_clank_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_radiator_clank_s7901.wav",
+   "seconds": 0.384,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_runner_shhff": {
+   "take": "e05_runner_shhff_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_runner_shhff_s7901.wav",
+   "seconds": 1.5,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_scamper": {
+   "take": "e05_scamper_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_scamper_s7901.wav",
+   "seconds": 1.989,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_shower_full": {
+   "take": "e05_shower_full_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_shower_full_s7901.wav",
+   "seconds": 5.987,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_shower_weak": {
+   "take": "e05_shower_weak_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_shower_weak_s7901.wav",
+   "seconds": 5.0,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_sink_splash": {
+   "take": "e05_sink_splash_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_sink_splash_s7901.wav",
+   "seconds": 0.208,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_soggy_crunch": {
+   "take": "e05_soggy_crunch_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_soggy_crunch_s7901.wav",
+   "seconds": 0.5,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_steam_hiss": {
+   "take": "e05_steam_hiss_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_steam_hiss_s7901.wav",
+   "seconds": 3.0,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_strike_sting": {
+   "take": "e05_strike_sting_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_strike_sting_s7901.wav",
+   "seconds": 0.267,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_tap_gush": {
+   "take": "e05_tap_gush_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_tap_gush_s7901.wav",
+   "seconds": 3.795,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_teeth_chatter": {
+   "take": "e05_teeth_chatter_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_teeth_chatter_s7901.wav",
+   "seconds": 1.984,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_thud": {
+   "take": "e05_thud_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_thud_s7901.wav",
+   "seconds": 1.0,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "e05_toothbrush_tok": {
+   "take": "e05_toothbrush_tok_s7901",
+   "kind": "sfx",
+   "path": "D:\\studio_media\\output\\jay78\\sfx_final\\e05_toothbrush_tok_s7901.wav",
+   "seconds": 0.179,
+   "basis": "recommended take on the sound sheet; owner accepted the recommended takes on JAY-78 card 4d6b516b (2026-12-08)"
+  },
+  "hollis_motif": {
+   "take": "hollis_motif_s7803",
+   "kind": "music",
+   "path": "D:\\studio_media\\output\\jay78\\music_final\\hollis_motif_s7803.wav",
+   "seconds": 12.0,
+   "basis": "edit default chosen by rule (only take that uses the full 12 s phrase); the sheet listed all music takes, the owner can swap any"
+  },
+  "mosh_motif": {
+   "take": "mosh_motif_s7814",
+   "kind": "music",
+   "path": "D:\\studio_media\\output\\jay78\\music_final\\mosh_motif_s7814.wav",
+   "seconds": 10.811,
+   "basis": "edit default chosen by rule (longest phrase (10.8 s)); the sheet listed all music takes, the owner can swap any"
+  },
+  "e05_cue_loop": {
+   "take": "e05_cue_loop_s7822",
+   "kind": "music",
+   "path": "D:\\studio_media\\output\\jay78\\music_final\\e05_cue_loop_s7822.wav",
+   "seconds": 32.0,
+   "basis": "edit default chosen by rule (cleanest loop seam (0.0009)); the sheet listed all music takes, the owner can swap any"
+  },
+  "stinger_clash": {
+   "take": "stinger_clash_s7832",
+   "kind": "music",
+   "path": "D:\\studio_media\\output\\jay78\\music_final\\stinger_clash_s7832.wav",
+   "seconds": 1.339,
+   "basis": "edit default chosen by rule (tightest hit (1.3 s)); the sheet listed all music takes, the owner can swap any"
+  },
+  "stinger_pop": {
+   "take": "stinger_pop_s7843",
+   "kind": "music",
+   "path": "D:\\studio_media\\output\\jay78\\music_final\\stinger_pop_s7843.wav",
+   "seconds": 1.085,
+   "basis": "edit default chosen by rule (tightest hit (1.1 s)); the sheet listed all music takes, the owner can swap any"
+  },
+  "stinger_wah": {
+   "take": "stinger_wah_s7852",
+   "kind": "music",
+   "path": "D:\\studio_media\\output\\jay78\\music_final\\stinger_wah_s7852.wav",
+   "seconds": 2.757,
+   "basis": "edit default chosen by rule (shortest single \"wah\" (2.8 s)); the sheet listed all music takes, the owner can swap any"
+  }
+ }
+}

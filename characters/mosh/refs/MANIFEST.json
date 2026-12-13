@@ -1,0 +1,38 @@
+{
+ "pick": "mosh_c012_s1632937091.png",
+ "pick_size": [
+  928,
+  1152
+ ],
+ "pick_sha256": "15e46bf7f8be4d5dfbdafe82d896f05712df727bc758aa13d0296c67e2b882f9",
+ "derived": {
+  "mosh_head_ref.png": {
+   "op": "crop+resize",
+   "box": [
+    225,
+    60,
+    775,
+    610
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "sha256": "3026dafdd9a3c784e5d8e1f8b9a29261b9219f081238f7d664aff4b7d1a8ee26"
+  },
+  "mosh_land_ref.png": {
+   "op": "shrink-onto-wide-canvas",
+   "from": "mosh_c012_s1632937091.png",
+   "size": [
+    1536,
+    928
+   ],
+   "fill_rgb": [
+    226,
+    226,
+    227
+   ],
+   "sha256": "3e2f45e2d3691c1e5f20ccbc0d4fa7f1d23abddfecb93edaeadcc638976dd72c"
+  }
+ }
+}

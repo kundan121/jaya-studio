@@ -1,0 +1,224 @@
+{
+ "lead": "hollis",
+ "status": "v1.0: checked against the frozen Bible section 8 (JAY-6 character-bible-hollis rev 6, owner card 59413413 on JAY-74) on 8 Dec 2026. No question change: the only v1.0 wording change ('five digits') is a finger count, which stays on the contact sheet (Art Director, JAY-53).",
+ "source": "JAY-53 document one-detail-questions rev 5 (rev 1 checked by the Art Director, comment 747dc96d; H-O2a wording and framing overrides per comment f5f7d394; H-O1a back-view note per comment 4e27b14d, 7 Dec 2026)",
+ "bible_qa_md": "D:\\youtube_channel\\characters\\hollis\\bible_draft\\50_qa.md",
+ "rules": "Each question: yes | no | not_visible (counts: a number | not_visible). A Bible item passes when every one of its questions is yes or not_visible; count ranges are applied in code.",
+ "check5": [
+  {
+   "id": "H-O1a",
+   "item": "O1",
+   "q": "Is she wearing a green cardigan (not another garment, and not a bright or neon green)? Only for a back view, where her face is not visible: from behind, a cardigan looks like a plain green knit top, and that counts as yes.",
+   "nv": "the torso is out of frame"
+  },
+  {
+   "id": "H-O1b",
+   "item": "O1",
+   "q": "Is the cardigan open at the front, not closed or buttoned?",
+   "nv": "the front of the torso is not visible (back view)"
+  },
+  {
+   "id": "H-O1c",
+   "item": "O1",
+   "q": "Are the cardigan cuffs ribbed?",
+   "nv": "both wrists are out of frame or hidden",
+   "frame_regions": [
+    "forearms",
+    "hands"
+   ]
+  },
+  {
+   "id": "H-O1d",
+   "item": "O1",
+   "q": "Is the cardigan hem ribbed?",
+   "nv": "the hem is out of frame or hidden",
+   "frame_regions": [
+    "belly"
+   ]
+  },
+  {
+   "id": "H-O1e",
+   "item": "O1",
+   "q": "Is the cardigan free of buttons?",
+   "nv": "the front of the cardigan is not visible"
+  },
+  {
+   "id": "H-O2a",
+   "item": "O2",
+   "q": "Is there a white or off-white shirt under the cardigan (not another colour)?",
+   "nv": "the chest and neck are not visible"
+  },
+  {
+   "id": "H-O2b",
+   "item": "O2",
+   "q": "Does the shirt have a collar?",
+   "nv": "the neck is not visible"
+  },
+  {
+   "id": "H-O3a",
+   "item": "O3",
+   "q": "Are the trousers black, or very dark green-black?",
+   "nv": "the legs are out of frame",
+   "frame_regions": [
+    "legs"
+   ]
+  },
+  {
+   "id": "H-O3b",
+   "item": "O3",
+   "q": "Are the trousers straight-leg (not flared, tight or cropped, and not shorts or a skirt)?",
+   "nv": "the legs are out of frame",
+   "frame_regions": [
+    "legs"
+   ]
+  },
+  {
+   "id": "H-O4a",
+   "item": "O4",
+   "q": "Is she without shoes?",
+   "nv": "both feet are out of frame or hidden",
+   "frame_regions": [
+    "feet"
+   ]
+  },
+  {
+   "id": "H-O4b",
+   "item": "O4",
+   "q": "Is she without socks?",
+   "nv": "both feet are out of frame or hidden",
+   "frame_regions": [
+    "feet"
+   ]
+  },
+  {
+   "id": "H-O5a",
+   "item": "O5",
+   "q": "Is the visible clothing free of logos and text?",
+   "nv": "no clothing is in frame"
+  },
+  {
+   "id": "H-O5b",
+   "item": "O5",
+   "q": "Is the visible clothing plain, with no pattern (stripes, checks, prints)?",
+   "nv": "no clothing is in frame"
+  },
+  {
+   "id": "H-O5c",
+   "item": "O5",
+   "q": "Is she without glasses?",
+   "nv": "the face is not visible"
+  },
+  {
+   "id": "H-O5d",
+   "item": "O5",
+   "q": "Is she without jewellery (earrings, necklace, rings, bracelets)?",
+   "nv": "the head, neck and hands are all not visible"
+  },
+  {
+   "id": "H-O6a",
+   "item": "O6",
+   "q": "Are the visible hands smooth plain oatmeal, with no stripes?",
+   "nv": "both hands are out of frame or hidden",
+   "frame_regions": [
+    "hands"
+   ]
+  },
+  {
+   "id": "H-O6b",
+   "item": "O6",
+   "q": "Are the visible feet smooth plain oatmeal, with no stripes?",
+   "nv": "both feet are out of frame or hidden",
+   "frame_regions": [
+    "feet"
+   ]
+  }
+ ],
+ "check6": [
+  {
+   "id": "H-M1a",
+   "item": "M1",
+   "q": "Does the forehead show a few short vertical dark stripes in the middle?",
+   "nv": "the forehead is not visible (back view)"
+  },
+  {
+   "id": "H-M1b",
+   "item": "M1",
+   "q": "Are the face markings the same on the left and the right side? A head turned to three-quarter makes the far side look smaller; that is not a difference.",
+   "nv": "both sides of the face are not visible at once (side and back views)"
+  },
+  {
+   "id": "H-M2",
+   "item": "M2",
+   "q": "Does each visible cheek show thin dark stripes running back from the eye?",
+   "nv": "no cheek is visible"
+  },
+  {
+   "id": "H-M3a",
+   "item": "M3",
+   "q": "Does the tail have dark rings across it (not a plain tail)?",
+   "nv": "the tail is out of frame or hidden",
+   "frame_regions": [
+    "tail"
+   ]
+  },
+  {
+   "id": "H-M3b",
+   "item": "M3",
+   "q": "Is the very end of the tail solid dark brown, with no light band at the end?",
+   "nv": "the end of the tail is out of frame or hidden",
+   "frame_regions": [
+    "tail"
+   ]
+  },
+  {
+   "id": "H-M3c",
+   "item": "M3",
+   "q": "Is the whole tail visible, from where it leaves the body to the end?",
+   "nv": null,
+   "role": "condition"
+  },
+  {
+   "id": "H-M3d",
+   "item": "M3",
+   "q": "How many dark rings are there before the dark tip? Do not count the tip.",
+   "nv": "the whole tail is not visible",
+   "type": "count",
+   "range": [
+    4,
+    6
+   ],
+   "only_if": "H-M3c",
+   "min_px": 300,
+   "size_part": "tail",
+   "note_jay168": "Art Director JAY-168 decision 2 (11 Dec 2026): count gates only when the whole tail is visible and its long side is >= 300 px in the source frame (provisional N); otherwise NOT_MEASURABLE. H-M3a/H-M3b (rings, dark tip) stay gating at every size."
+  },
+  {
+   "id": "H-M4",
+   "item": "M4",
+   "q": "Below the shirt collar (torso, arms, hands, feet), is she free of stripes and spots? Ignore the head, neck and nape.",
+   "nv": "nothing below the collar is visible"
+  },
+  {
+   "id": "H-M4b",
+   "item": "M4",
+   "q": "Are both hands the same light tone as her face and neck, with no dark-brown paws, fingertips or marks?",
+   "nv": "both hands are out of frame or hidden",
+   "frame_regions": [
+    "hands"
+   ],
+   "note_jay168": "Art Director comment ac37b538 (12 Dec 2026): gating; positive test case = v2c epoch-8 s700401 (dark paws), negative = current-LoRA s700401"
+  },
+  {
+   "id": "H-M5a",
+   "item": "M5",
+   "q": "Are the eyes lime green (not grey or any other colour)?",
+   "nv": "both eyes are closed or not visible"
+  },
+  {
+   "id": "H-M5b",
+   "item": "M5",
+   "q": "Is the fur oatmeal with brown markings only, with no white, ginger or grey patches? A lighter muzzle, chin and throat is normal (painted light on the same fur) and is not a white patch.",
+   "nv": null
+  }
+ ]
+}

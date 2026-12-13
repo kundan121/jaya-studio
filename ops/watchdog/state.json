@@ -1,0 +1,32 @@
+{
+  "check_failures": 0,
+  "last_check_at": "2026-12-01T06:30:31.915019+00:00",
+  "last_mode": "hourly",
+  "last_verdict": "STALLED",
+  "notified": {
+    "at": "2026-11-30T19:30:23.790252+00:00",
+    "commentId": "06e12c0f-817e-4aff-9cab-3f2f1d882ecc",
+    "items": [
+      "JAY-10:unblock",
+      "JAY-17:approval:ef6e9920",
+      "JAY-24:approval:d5960892",
+      "JAY-25:approval:5c56dbba",
+      "JAY-26:approval:7083a5f7",
+      "JAY-27:approval:b8241914",
+      "JAY-28:approval:17140547",
+      "JAY-29:approval:9afc0941",
+      "JAY-30:approval:c94e0fff",
+      "JAY-31:approval:9c096e87",
+      "JAY-32:approval:14c6c980",
+      "JAY-33:approval:5e8ca35a",
+      "JAY-34:card:83758eeb",
+      "JAY-9:chat"
+    ]
+  },
+  "stalled_acked": {
+    "JAY-1:stale_wake": "2026-11-29T20:23:06.481733+00:00",
+    "agent:Art Director:is": "2026-12-01T06:30:31.915019+00:00",
+    "agent:CEO:is": "2026-12-01T06:30:31.915019+00:00",
+    "agent:Studio Pipeline Engineer:is": "2026-12-01T06:30:31.915019+00:00"
+  }
+}

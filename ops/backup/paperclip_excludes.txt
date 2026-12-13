@@ -1,0 +1,13 @@
+# Paperclip data NOT copied into the backup (JAY-4, 7 Dec 2026). One restic exclude pattern per line.
+# Live Postgres files: copying them while the server runs gives a broken copy. The SQL dumps in data\backups cover the database.
+C:\Users\Admin\.paperclip\instances\default\db
+# Keys and signing secrets. The repository has no password, so these stay out (see README_nightly.md, "What is not saved").
+C:\Users\Admin\.paperclip\instances\default\secrets
+C:\Users\Admin\.paperclip\instances\default\.env
+C:\Users\Admin\.paperclip\instances\default\ai-local-logins
+C:\Users\Admin\.paperclip\cli
+# Per-run files that hold run tokens, caches and lock files: rebuilt by Paperclip on every run.
+C:\Users\Admin\.paperclip\instances\default\companies\*\agents\*\claude-runtime
+C:\Users\Admin\.paperclip\instances\default\companies\*\claude-prompt-cache
+C:\Users\Admin\.paperclip\instances\default\locks
+C:\Users\Admin\.paperclip\instances\default\runtime-info.json

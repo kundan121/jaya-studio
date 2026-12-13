@@ -1,0 +1,57 @@
+{
+ "who": "hollis",
+ "status": "DRAFT v1.0 - measured, not frozen, awaiting user approval",
+ "title": "Hollis - the Planner (cat, 29, she/her)",
+ "one_liner": "Lease Enemies, Channel A  |  shape language: verticals and triangles",
+ "source": "hollis/approved_pick/hollis_c036_s1250669528.png",
+ "source_sha256": "68878f0e40e44a2bd8ac7cbf79bae02578b2ae154f806bc91e328d583011522c",
+ "method": "tools/palette_regions.py (explicit region + Lab-range masks) and tools/palette_check.py v2 (garment key-light tone); measured 2026-11-30",
+ "colours": [
+  {
+   "id": "fur",
+   "name": "Oatmeal fur",
+   "hex": "#C2A07F",
+   "role": "face, neck, hands, feet"
+  },
+  {
+   "id": "markings",
+   "name": "Tabby brown",
+   "hex": "#4C3F32",
+   "role": "forehead and cheek stripes, tail rings and tip, ear rims"
+  },
+  {
+   "id": "cardigan",
+   "name": "Forest green",
+   "hex": "#4C7049",
+   "shade": "#2E4430",
+   "role": "open-front cardigan (key-light tone; shade is derived)"
+  },
+  {
+   "id": "shirt",
+   "name": "Warm white",
+   "hex": "#F7F0E7",
+   "role": "collared shirt"
+  },
+  {
+   "id": "trousers",
+   "name": "Ink black",
+   "hex": "#20211C",
+   "role": "trousers"
+  },
+  {
+   "id": "eyes",
+   "name": "Pale lime",
+   "hex": "#A5B868",
+   "role": "irises"
+  }
+ ],
+ "accents": [
+  {
+   "id": "pink",
+   "name": "Blush pink",
+   "hex": "#BD8472",
+   "role": "nose and inner ears: a tint of the fur, under 2% of the figure"
+  }
+ ],
+ "landmarks": {}
+}

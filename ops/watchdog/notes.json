@@ -1,0 +1,6 @@
+{
+  "_comment": "Optional wording overrides for the watchdog digest. Key: '<task id>:<ask type>' (ask types: approval, review, assigned, unblock, chat). Remove an entry once it no longer applies.",
+  "ask_notes": {
+    "JAY-17:approval": "don't approve the task itself yet, because that would close it before the channel exists. To tidy it up, choose Request changes with the comment \"early\""
+  }
+}

@@ -1,0 +1,80 @@
+{
+ "turn_front": "mosh_turn_front__v2_s961242221.png",
+ "turn_34": "mosh_turn_34__v2_s1762292089.png",
+ "turn_side": "mosh_turn_side__v2_s279218473.png",
+ "turn_back": "mosh_turn_back_s1493057708.png",
+ "hands": "mosh_hands__v2_s1014737698.png",
+ "pose_00_running": "mosh_pose_00_running_s1340869952__pn.png",
+ "pose_09_sitting": "mosh_pose_09_sitting_s1809575602__pn.png",
+ "pose_01_jumping": "mosh_pose_01_jumping_s1896421678.png",
+ "pose_02_falling": "mosh_pose_02_falling__v2_s1921251095.png",
+ "pose_04_sneaking": "mosh_pose_04_sneaking__v2_s480819622.png",
+ "pose_05_pointing": "mosh_pose_05_pointing_s1172762987.png",
+ "pose_11_celebrating": "mosh_pose_11_celebrating_s1764634037.png",
+ "expr_00_happy": "mosh_expr_00_happy__v2_s1290459538.png",
+ "expr_01_sad": "mosh_expr_01_sad__v2_s711187755.png",
+ "expr_02_angry": "mosh_expr_02_angry__v2_s2061254239.png",
+ "expr_03_surprised": "mosh_expr_03_surprised__v2_s647429251.png",
+ "expr_04_scared": "mosh_expr_04_scared__v2_s1511630565.png",
+ "expr_05_smug": "mosh_expr_05_smug__v2_s1367783160.png",
+ "expr_06_embarrassed": "mosh_expr_06_embarrassed__v2_s1080236004.png",
+ "expr_07_bored": "mosh_expr_07_bored__v2_s841304460.png",
+ "expr_09_excited": "mosh_expr_09_excited__v2_s1792049099.png",
+ "expr_10_confused": "mosh_expr_10_confused__v2_s1755978900.png",
+ "expr_11_disgusted": "mosh_expr_11_disgusted__v2_s2038241548.png",
+ "expr_12_determined": "mosh_expr_12_determined__v2_s1286271478.png",
+ "expr_13_smirking": "mosh_expr_13_smirking__v2_s1382247990.png",
+ "expr_14_crying": "mosh_expr_14_crying__v2_s394476062.png",
+ "expr_08_sleepy": "mosh_expr_08_sleepy__v2_s1119275485.png",
+ "expr_15_laughing": "mosh_expr_15_laughing__v2_s1432822233.png",
+ "pose_03_slipping": "mosh_pose_03_slipping__v2_s1892991771.png",
+ "pose_06_shrugging": "mosh_pose_06_shrugging__v2_s84459767.png",
+ "pose_07_facepalming": "mosh_pose_07_facepalming__v2_s2110783973.png",
+ "pose_08_carrying": "mosh_pose_08_carrying__v2_s109693668.png",
+ "pose_10_lying": "mosh_pose_10_lying__v2_s810083012__pn.png",
+ "_dos": [
+  [
+   "turn_front",
+   "Right: front view in your approved mustard, symmetric mask, dark paws"
+  ],
+  [
+   "expr_02_angry",
+   "Right: head and shoulders, same mask and cream markings, same hoodie"
+  ],
+  [
+   "pose_03_slipping",
+   "Right: full body in frame, hoodie in spec, tail rings visible, no props"
+  ],
+  [
+   "pose_10_lying",
+   "Right: lying pose, hood down, whole body in frame"
+  ]
+ ],
+ "_donts": [
+  [
+   "mosh_turn_front_s790873240.png",
+   "Wrong: neon-yellow hoodie (dE 27 from your approved pick). The AI drifts this way"
+  ],
+  [
+   "mosh_turn_side__v2_s1610573729.png",
+   "Wrong: human pink feet. His paws are dark brown-black"
+  ],
+  [
+   "mosh_pose_03_slipping_s1259832272.png",
+   "Wrong: an invented banana peel. Props come from the script only"
+  ],
+  [
+   "mosh_pose_10_lying__v2_s222990830.png",
+   "Wrong: hood up, pink toes and stains on the floor. The hood is always down"
+  ]
+ ],
+ "_notes": "Of the 12 pose views, 7 are second-pass takes (full body in frame, no props except a plain box and a chair) and 5 are first-pass takes that passed the same checks (running, jumping, pointing, sitting, celebrating). All 16 expressions and all 8 mouth shapes are head-and-shoulders takes made from the same crop of your pick, so framing and head size match. 3 pose views (running, sitting, lying) are garment-colour-corrected copies of AI takes, because the colour had drifted. Only the garment colour changed. The originals are kept and every change is logged in `sheets\\palette_norm.jsonl`. Takes that showed shoes, striped feet, a banana peel, extra eyes or a drifted colour were rejected. The reasons are on sheet 5, and nothing was deleted.",
+ "mouth_closed": "mosh_mouth_closed__v2_s225846899.png",
+ "mouth_A-open": "mosh_mouth_A-open__v2_s137645066.png",
+ "mouth_E-wide": "mosh_mouth_E-wide__v2_s323175109.png",
+ "mouth_O-round": "mosh_mouth_O-round__v2_s552649512.png",
+ "mouth_M-pressed": "mosh_mouth_M-pressed__v2_s927945051.png",
+ "mouth_F-teeth": "mosh_mouth_F-teeth__v2_s696018736.png",
+ "mouth_L-tongue": "mosh_mouth_L-tongue__v2_s1441580517.png",
+ "mouth_rest-smile": "mosh_mouth_rest-smile__v2_s2108917214.png"
+}

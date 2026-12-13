@@ -1,0 +1,305 @@
+{
+ "lead": "hollis",
+ "status": "v1.0: Bible frozen on 7 Dec 2026 (owner card 59413413 on JAY-74). Valid for publishing.",
+ "sources": {
+  "palette": {
+   "file": "D:\\youtube_channel\\characters\\hollis\\palette.json",
+   "sha256": "83a39db99b2365f032c77e69ff8a9748f383d3368a4dbc28cc5f90ee924eb2a1"
+  },
+  "proportions": {
+   "file": "D:\\youtube_channel\\characters\\hollis\\proportions.json",
+   "sha256": "64102d96cd75856838feca8a2368e4c76775677fc7aa3dca2c88e827e6fe2644"
+  },
+  "selected": {
+   "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\selected.json",
+   "sha256": "f0e3caf77378669b03274d9371b1360f0c84b07162599f90cd48c04ad03dafb4"
+  },
+  "qa_md": {
+   "file": "D:\\youtube_channel\\characters\\hollis\\bible_draft\\50_qa.md",
+   "sha256": "b30abf13008f8aaf0e7f2a6cd6aca26c6645753225dfa1090382ba2251c15925"
+  },
+  "check4_targets": {
+   "file": "D:\\youtube_channel\\pipeline\\continuity_qa\\check4_targets.json",
+   "sha256": "cc25926b9f30ca90d92421678de1a25a73686b20d68b1fad01f30307629d8710"
+  }
+ },
+ "check1_palette_gate": {
+  "region": "cardigan",
+  "hex": "#4C7049",
+  "mask_hsv": {
+   "hue": [
+    90,
+    170
+   ],
+   "smin": 0.25,
+   "vmin": 0.1
+  },
+  "max_dE": 8.0,
+  "max_hue_deg": 6.0,
+  "min_pixels": 500
+ },
+ "check2_palette_advisory": {
+  "max_dE": 12.0,
+  "min_pixels": 200,
+  "regions": [
+   {
+    "region": "fur",
+    "hex": "#C2A07F",
+    "L": [
+     60,
+     80
+    ],
+    "C": [
+     14,
+     32
+    ],
+    "h": [
+     55,
+     90
+    ]
+   },
+   {
+    "region": "markings",
+    "hex": "#4C3F32",
+    "L": [
+     18,
+     40
+    ],
+    "C": [
+     5,
+     20
+    ],
+    "h": [
+     35,
+     100
+    ]
+   },
+   {
+    "region": "shirt",
+    "hex": "#F7F0E7",
+    "L": [
+     82,
+     100
+    ],
+    "C": [
+     2.5,
+     12
+    ],
+    "h": null
+   },
+   {
+    "region": "trousers",
+    "hex": "#20211C",
+    "L": [
+     0,
+     20
+    ],
+    "C": [
+     0,
+     12
+    ],
+    "h": null
+   },
+   {
+    "region": "eyes",
+    "hex": "#A5B868",
+    "L": [
+     60,
+     90
+    ],
+    "C": [
+     40,
+     90
+    ],
+    "h": [
+     95,
+     125
+    ]
+   }
+  ]
+ },
+ "check3_identity": {
+  "references": [
+   {
+    "view": "turn_front",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_turn_front__v2_s89796454.png",
+    "sha256": "60b6c884b78abfdd6912ff780b05edbc5d5d4bc5fcc50bcb36a62f57c876d479"
+   },
+   {
+    "view": "turn_34",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_turn_34__v2_s430266070.png",
+    "sha256": "2ac3d18d2082161ebb5ab76e31b78305c97dedb2c190ea0429c3e171567a96fd"
+   },
+   {
+    "view": "turn_side",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_turn_side__v2_s215823790.png",
+    "sha256": "78693fa42a03bcb58d78f8e05105ebba391c0bfc83e06f75db7752aa1291249d"
+   },
+   {
+    "view": "turn_back",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_turn_back__v2_s89354299.png",
+    "sha256": "5529595eaf79f5bb8c20e6aa74eef01fb6ec186c0e53b6d2fd946f14a65c436a"
+   },
+   {
+    "view": "expr_00",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_00_happy__v2_s1805745780.png",
+    "sha256": "b6b50356ad7b68956f1681ffc663078550df590093db4b81db0fb504e6b77f01"
+   },
+   {
+    "view": "expr_01",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_01_sad__v2_s684341910.png",
+    "sha256": "1fde616253f84460c294eb7446a1d40af7520bc4493f73d744dbd81c5b79b01b"
+   },
+   {
+    "view": "expr_02",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_02_angry__v2_s684917274.png",
+    "sha256": "4254bc014c8cc1729307dfd029b4d2e76cb9429c630b803a6a0a15d0b03ba596"
+   },
+   {
+    "view": "expr_03",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_03_surprised__v2_s1009593809.png",
+    "sha256": "7db33559a24bb8574572dfe2dcf39e7f97843f3053b24e38f866ec2197ea22dd"
+   },
+   {
+    "view": "expr_04",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_04_scared__v2_s717986857.png",
+    "sha256": "3d961977064d98a7f71de27abe2dd5af99f96c41a2ccbe06cfc5b4d81f547037"
+   },
+   {
+    "view": "expr_05",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_05_smug__v2_s41279981.png",
+    "sha256": "546fc3a61bfd131715cd8312c4923f39735f70a376bfaef58a3b3ab46e5db7e0"
+   },
+   {
+    "view": "expr_06",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_06_embarrassed__v2_s166330190.png",
+    "sha256": "e995705745e398804a31c5c86a66566d55bc8905bcda3f3963e6ce54daf5d565"
+   },
+   {
+    "view": "expr_07",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_07_bored__v2_s605439426.png",
+    "sha256": "e0be817bc558068a2f9adc030aa208d97fdd3a7ba67869029f9a650f866beb77"
+   },
+   {
+    "view": "expr_08",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_08_sleepy__v2_s419523278.png",
+    "sha256": "38bd6fbcc59b10ac490e3319c555eec6972c5405e0fc7090633296173aea15a8"
+   },
+   {
+    "view": "expr_09",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_09_excited__v2_s1591813712.png",
+    "sha256": "3ae8ba5c29eb3aa83df97efc056a5fb05d79aa19128f00eb14cb65cb6499a400"
+   },
+   {
+    "view": "expr_10",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_10_confused__v2_s420452958.png",
+    "sha256": "e96bb15c9feefe40c5288155c5c36621f5340ce25806e8bf463adb6efd2c2e68"
+   },
+   {
+    "view": "expr_11",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_11_disgusted__v2_s772907588.png",
+    "sha256": "447600cb86356b5968876e3c53f22418916af8bc7b1c9734895ac414a08502e7"
+   },
+   {
+    "view": "expr_12",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_12_determined__v2_s989959875.png",
+    "sha256": "5f7f21e9c52802d189ddf2b19ff6bb8219cd54ad095f0ce1aa5ede0bd8554b5d"
+   },
+   {
+    "view": "expr_13",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_13_smirking__v2_s1375322231.png",
+    "sha256": "b6c2621039811fdaa4e316f8ae5bac05f9946b55d0847337600c306d99058e07"
+   },
+   {
+    "view": "expr_14",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_14_crying__v2_s445846554.png",
+    "sha256": "1d6dce1b2485db64049041314ce137fdc66cbf71ded20ed525b098bb74ad7f4f"
+   },
+   {
+    "view": "expr_15",
+    "file": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_expr_15_laughing__v2_s318826242.png",
+    "sha256": "130170d541a976550c6b205b261d8723431fe5c7765e969806ba4322ae05ced3"
+   }
+  ],
+  "models": [
+   "dinov2-base",
+   "clip-vit-l-14-laion2b"
+  ],
+  "threshold": {
+   "dinov2-base": null,
+   "clip-vit-l-14-laion2b": 0.8
+  },
+  "threshold_note": "CLIP >= 0.80 for both leads (owner card 59413413 on JAY-74). DINOv2 is recorded for information only. To be replaced by the 5th percentile of approved pilot shots, with the owner's approval.",
+  "gate": [
+   "clip-vit-l-14-laion2b"
+  ],
+  "info_only": [
+   "dinov2-base"
+  ]
+ },
+ "check4_proportions": {
+  "tolerance": 0.1,
+  "targets": {
+   "heads_tall": 7.5818,
+   "body_width_over_figure": 0.3487,
+   "shoulder_width_over_head_width": 1.4338
+  },
+  "gate": [
+   "heads_tall",
+   "body_width_over_figure"
+  ],
+  "advisory": {
+   "shoulder_width_over_head_width": {
+    "review_beyond": 0.15
+   }
+  },
+  "decision": "JAY-61 Art Director decisions on check 4 v2, 2026-12-07",
+  "applies_to": "only frames that pass the pose gate (whole body, standing on both feet, arms down, facing the viewer, unblocked); other frames are SKIPPED and logged with the failed gate field",
+  "targets_source": "check4_targets.json (mean of 4 crops of hollis_turn_front__v2_s89796454.png)",
+  "hand_measured_proportions_json": {
+   "heads_tall": 7.8409,
+   "body_width_over_figure": 0.3457,
+   "shoulder_width_over_head_width": 1.3835
+  }
+ },
+ "check5_outfit": [
+  "Is the cardigan forest green, open at the front, with ribbed cuffs and hem and no buttons?",
+  "Is there a warm-white collared shirt under it?",
+  "Are the trousers black (or very dark green-black in light) and straight-leg?",
+  "Are the feet bare, with no shoes and no socks (when the feet are in frame)?",
+  "Is the clothing free of logos, text and patterns, and is she free of glasses and jewellery?",
+  "When her hands and feet are in frame: are they smooth plain oatmeal, with no stripes, five digits (four fingers and a thumb) on each hand and five toes on each foot?"
+ ],
+ "check6_markings": [
+  "Does the forehead show a few short vertical dark stripes in the middle, and are the face markings the same on the left and the right?",
+  "Does each cheek show thin dark stripes running back from the eye?",
+  "When the tail is in frame: does it have dark rings across it (4 to 6 when the whole tail shows) and a long solid dark tip?",
+  "Are the body, arms, hands and feet free of stripes and spots?",
+  "Are the eyes lime-green (not grey or any other colour), and is the fur oatmeal with brown markings only (no white, ginger or grey patches)?"
+ ],
+ "vlm_accepted": {
+  "check5": true,
+  "check6": true,
+  "check4": true
+ },
+ "vlm_accepted_record": {
+  "checks": [
+   "check5",
+   "check6"
+  ],
+  "decided_by": "owner (Paperclip card 84a4a479 on JAY-53, accepted 2026-12-07T06:11:58Z)",
+  "basis": "JAY-53 document vlm-acceptance-summary rev 1",
+  "condition": "gates only once questions\\<lead>.json is no longer DRAFT (Bible v1.0); enforced in run_qa.vlm_gate",
+  "questions_sha256": "fc6d0c5460f51552d777f7140a1d452ffc7c1186a05fcdcdc0ee0e23cce4e925"
+ },
+ "vlm_accepted_record_check4": {
+  "checks": [
+   "check4"
+  ],
+  "decided_by": "owner (Paperclip card ebf5e0de on JAY-9, accepted 2026-12-07T07:34:25Z)",
+  "basis": "JAY-9 comment 2f4cabf7; eval D:\\studio_media\\logs\\continuity_qa\\check4v2_eval_20261207_125052.json; Art Director decisions JAY-61",
+  "condition": "a check-4 PASS counts only while the profile status is not DRAFT (targets re-measured on the v1.0 masters); enforced in run_qa.vlm_gate. A FAIL always fails.",
+  "prop4_sha256": "2eee777974a7b90f65bd7e2561f2593efbbfa5b739d1ac1d8ff5a4f4c452b7d9",
+  "vlm_sha256": "9e9b066b1a66843b74809bdf26d35398c1d32a3b3e26bce8bbce44ea40722cb1"
+ }
+}

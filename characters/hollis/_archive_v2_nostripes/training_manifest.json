@@ -1,0 +1,336 @@
+{
+ "lead": "hollis",
+ "trigger": "LEhollis",
+ "created_utc": "2026-12-01T06:43:04Z",
+ "note": "Seed set from the selected model-sheet views. Plain backgrounds by design; JAY-20 adds background variety by compositing. Draft until the Bible is approved; the creative-pass masters replace the front, three-quarter, side and back views.",
+ "images": [
+  {
+   "view": "turn_front",
+   "group": "turn",
+   "file": "sheets/hollis_turn_front__v2_s1521907574.png",
+   "sha256": "855ffc27853515d9d606f00dd377eff61d553d03543a47b0101ec11a6b9d1763",
+   "caption": "LEhollis, front view, standing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1521907574 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "turn_34",
+   "group": "turn",
+   "file": "sheets/hollis_turn_34__v2_s735104511.png",
+   "sha256": "73a7c659806afaf6cbf33df993f66614d0a1723165e41cbf6bef689450a4271e",
+   "caption": "LEhollis, three-quarter view, standing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 735104511 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "turn_side",
+   "group": "turn",
+   "file": "sheets/hollis_turn_side__v2_s1517973842.png",
+   "sha256": "9229c219887b6aa78cd75dc1d80a907147fbbeebaca1c57d5a04538b7d982dec",
+   "caption": "LEhollis, side view, standing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1517973842 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "turn_back",
+   "group": "turn",
+   "file": "sheets/hollis_turn_back__v2_s1802774523__pn.png",
+   "sha256": "dffc60484b3c332b244046cb44ceeb198dbd759c5d9ba7bf594eb5036aaeea6d",
+   "caption": "LEhollis, back view, standing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1802774523 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png + garment colour normalisation (palette_norm.jsonl)"
+  },
+  {
+   "view": "expr_00_happy",
+   "group": "expr",
+   "file": "sheets/hollis_expr_00_happy__v2_s1416954398.png",
+   "sha256": "be04c2ca78f2b2abd6f2797cc04f84db00e86c994ab9f2c3d425231a8be9145a",
+   "caption": "LEhollis, head and shoulders, happy expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1416954398 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_01_sad",
+   "group": "expr",
+   "file": "sheets/hollis_expr_01_sad__v2_s1570736108.png",
+   "sha256": "c74a94049f4a9894a230ff31da4212bba25882c498fa1e59caab43a22fe93a4e",
+   "caption": "LEhollis, head and shoulders, sad expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1570736108 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_02_angry",
+   "group": "expr",
+   "file": "sheets/hollis_expr_02_angry__v2_s1754562819.png",
+   "sha256": "9e7ce473cd369734217bff729c96deff22d1783b9ae0a264a92f6642c58f0d22",
+   "caption": "LEhollis, head and shoulders, angry expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1754562819 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_03_surprised",
+   "group": "expr",
+   "file": "sheets/hollis_expr_03_surprised__v2_s1162939083.png",
+   "sha256": "04a545292b35bb0fd08bb40ec3fe19581297b4c346d68b7a6eaee30a205aed00",
+   "caption": "LEhollis, head and shoulders, surprised expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1162939083 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_04_scared",
+   "group": "expr",
+   "file": "sheets/hollis_expr_04_scared__v2_s1942081508.png",
+   "sha256": "751c96e66bdb0b67fd38caf1c34400767e68cec222d24283d86395bf20f11e9f",
+   "caption": "LEhollis, head and shoulders, scared expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1942081508 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_05_smug",
+   "group": "expr",
+   "file": "sheets/hollis_expr_05_smug__v2_s326379869.png",
+   "sha256": "9360eaf6582ecfd9d471dc8a96a034f1cb897f435bd851d07d79d0e7760d9976",
+   "caption": "LEhollis, head and shoulders, smug expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 326379869 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_06_embarrassed",
+   "group": "expr",
+   "file": "sheets/hollis_expr_06_embarrassed__v2_s96248771.png",
+   "sha256": "11e638e87872e011aa22e56a1387b11a81c9ff9841e4f8b4d1d887a1f40615b7",
+   "caption": "LEhollis, head and shoulders, embarrassed expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 96248771 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_07_bored",
+   "group": "expr",
+   "file": "sheets/hollis_expr_07_bored__v2_s938789279.png",
+   "sha256": "730c09e7c5b088b52f799efb5f172b4bbf7819c838dbff34343fe96cccfd16bc",
+   "caption": "LEhollis, head and shoulders, bored expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 938789279 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_08_sleepy",
+   "group": "expr",
+   "file": "sheets/hollis_expr_08_sleepy__v2_s1961064984.png",
+   "sha256": "db42258596b9ce91f4198ee1537e91dd620bed913294ab768851528f62631fa5",
+   "caption": "LEhollis, head and shoulders, sleepy expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1961064984 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_09_excited",
+   "group": "expr",
+   "file": "sheets/hollis_expr_09_excited__v2_s841096846.png",
+   "sha256": "b2ec8b9f3d56d78331357b0b32f647d7964f9a397bf69e21aca92d7a2dfd6a12",
+   "caption": "LEhollis, head and shoulders, excited expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 841096846 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_10_confused",
+   "group": "expr",
+   "file": "sheets/hollis_expr_10_confused__v2_s1523365819.png",
+   "sha256": "7c35d1d889464410e0483b9abb5d97e4f8603054dbc2872433d843811300a8f2",
+   "caption": "LEhollis, head and shoulders, confused expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1523365819 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_11_disgusted",
+   "group": "expr",
+   "file": "sheets/hollis_expr_11_disgusted__v2_s1844439346.png",
+   "sha256": "50e9b2aeb8095df0d4a07785ff2b7b6b6336736e164f2a6e82d4d156b36bafeb",
+   "caption": "LEhollis, head and shoulders, disgusted expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1844439346 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_12_determined",
+   "group": "expr",
+   "file": "sheets/hollis_expr_12_determined__v2_s992329140.png",
+   "sha256": "ba43d06c58a71e0686cb689502ab4f44ba3d87544b09d012f6d9a8fb2ea0a4d1",
+   "caption": "LEhollis, head and shoulders, determined expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 992329140 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_13_smirking",
+   "group": "expr",
+   "file": "sheets/hollis_expr_13_smirking__v2_s1837223722.png",
+   "sha256": "ba6275be20654b50a8fdd63c087c46da099b2878a6adf092a84b5ea78d82b27e",
+   "caption": "LEhollis, head and shoulders, smirking expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1837223722 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_14_crying",
+   "group": "expr",
+   "file": "sheets/hollis_expr_14_crying__v2_s363449362.png",
+   "sha256": "2a7192636f6bf2fb8a9aa93e2d2db426985c1382e298dba3737872322ce77eeb",
+   "caption": "LEhollis, head and shoulders, crying expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 363449362 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "expr_15_laughing",
+   "group": "expr",
+   "file": "sheets/hollis_expr_15_laughing__v2_s2003090182.png",
+   "sha256": "8259b6862a3c303bcca0131b24142a05d89414bdb939d5d380505438ca704eb3",
+   "caption": "LEhollis, head and shoulders, laughing expression, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 2003090182 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "pose_00_running",
+   "group": "pose",
+   "file": "sheets/hollis_pose_00_running__v2_s1084402534.png",
+   "sha256": "98f6588742e946c66280c4add2c7bae1429b80fd34d7e451c825185149b996e5",
+   "caption": "LEhollis, full body, running, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1084402534 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_01_jumping",
+   "group": "pose",
+   "file": "sheets/hollis_pose_01_jumping__v2_s1141453057.png",
+   "sha256": "0b31d942412153cd0057ada9065c7737abe4a5a85187c1e5a5c9ae4030ca1d46",
+   "caption": "LEhollis, full body, jumping, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1141453057 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_02_falling",
+   "group": "pose",
+   "file": "sheets/hollis_pose_02_falling__v2_s263217922.png",
+   "sha256": "429acca7cc10a2ca00dec239f03ee7e2508730e0a1e64508956a1ce7bcce4f7c",
+   "caption": "LEhollis, full body, falling backwards, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 263217922 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_03_slipping",
+   "group": "pose",
+   "file": "sheets/hollis_pose_03_slipping__v2_s1890778809.png",
+   "sha256": "638a4a87c6f68d415b11217d71a51443bd67dbab68f5b4a9efe6f5c62d0c42e9",
+   "caption": "LEhollis, full body, slipping, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1890778809 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_04_sneaking",
+   "group": "pose",
+   "file": "sheets/hollis_pose_04_sneaking__v2_s1759064249.png",
+   "sha256": "4edcb04a913abb44a830e779c87396ed7fe6abac058f8981858eaefaf1c84bfc",
+   "caption": "LEhollis, full body, sneaking on tiptoe, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1759064249 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_05_pointing",
+   "group": "pose",
+   "file": "sheets/hollis_pose_05_pointing__v2_s1575071217.png",
+   "sha256": "a166cf988c18f56fcd3980bba7afdb585fdb85ee14a6580049500fd05fc62418",
+   "caption": "LEhollis, full body, pointing, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1575071217 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_06_shrugging",
+   "group": "pose",
+   "file": "sheets/hollis_pose_06_shrugging__v2_s180082076.png",
+   "sha256": "dafcca69d1592f4ed1ddd3a2d75b3734e00e4f0641dba7d2fd4d1574f0e04d8b",
+   "caption": "LEhollis, full body, shrugging, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 180082076 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_07_facepalming",
+   "group": "pose",
+   "file": "sheets/hollis_pose_07_facepalming__v2_s1938881064.png",
+   "sha256": "b986c085d8e1b2438cdbf4b6489b63c041f4be9901a5fca71f152690c8acb752",
+   "caption": "LEhollis, full body, facepalming, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1938881064 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_08_carrying",
+   "group": "pose",
+   "file": "sheets/hollis_pose_08_carrying__v2_s411768128.png",
+   "sha256": "ab99effe9cb9349d5fb07c4659ccc2de9022aca73ed728cb11194084cbefa60d",
+   "caption": "LEhollis, full body, carrying a box, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 411768128 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_09_sitting",
+   "group": "pose",
+   "file": "sheets/hollis_pose_09_sitting__v2_s1003738572.png",
+   "sha256": "478e9a9658e260d2765f7bb8812001d5fde70a3500055df0fd4255329fbdb1f6",
+   "caption": "LEhollis, full body, sitting on a chair, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1003738572 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "pose_10_lying",
+   "group": "pose",
+   "file": "sheets/hollis_pose_10_lying__v2_s767103063.png",
+   "sha256": "25ab3b375b5f32ddeb153f1a2f3c5a7a8fde19e3948d96c24b2a88d011f09692",
+   "caption": "LEhollis, full body, lying on the floor, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 767103063 steps 20 cfg 2.5 denoise 1.0 src hollis_land_ref.png"
+  },
+  {
+   "view": "pose_11_celebrating",
+   "group": "pose",
+   "file": "sheets/hollis_pose_11_celebrating__v2_s981567572.png",
+   "sha256": "1d2a8b373181936886453ec9bf098c1aaa7a1cec51faf7d685293a522ceacd2f",
+   "caption": "LEhollis, full body, celebrating with both arms up, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 981567572 steps 20 cfg 2.5 denoise 1.0 src hollis_full_ref.png"
+  },
+  {
+   "view": "hands",
+   "group": "hands",
+   "file": "sheets/hollis_hands__v2_s983035374.png",
+   "sha256": "11ac767a3973f123160e49d7cead1d27e20f56571dbf06c50cadfea266db6d20",
+   "caption": "LEhollis, close-up of both hands, open palm and fist, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 983035374 steps 20 cfg 2.5 denoise 1.0 src hollis_c036_nostripes_s360718911.png"
+  },
+  {
+   "view": "mouth_closed",
+   "group": "mouth",
+   "file": "sheets/hollis_mouth_closed__v2_s987581574.png",
+   "sha256": "23fe1354f4b450f035da880a64c3e28d55f5a748938339ca6c02fd9886da662c",
+   "caption": "LEhollis, head and shoulders, mouth closed, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 987581574 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "mouth_A-open",
+   "group": "mouth",
+   "file": "sheets/hollis_mouth_A-open__v2_s1622390619.png",
+   "sha256": "629b8b4b2c14a31e1ae958fe95ce7cf69acf54e352139b821e53a07e4025aeef",
+   "caption": "LEhollis, head and shoulders, mouth open wide, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1622390619 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "mouth_E-wide",
+   "group": "mouth",
+   "file": "sheets/hollis_mouth_E-wide__v2_s1124929769.png",
+   "sha256": "59564dc645d7bacee0baaa678a0e72ecfb46d70a1dc718c6c727beeddd2aefff",
+   "caption": "LEhollis, head and shoulders, wide grin showing teeth, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1124929769 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "mouth_O-round",
+   "group": "mouth",
+   "file": "sheets/hollis_mouth_O-round__v2_s1017995958.png",
+   "sha256": "7fc54795ef94b4dd708d0bd6d1f8fbaac22654d4b2a2e26618d2b772f4c9ad93",
+   "caption": "LEhollis, head and shoulders, small round open mouth, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1017995958 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "mouth_M-pressed",
+   "group": "mouth",
+   "file": "sheets/hollis_mouth_M-pressed__v2_s858953195.png",
+   "sha256": "f8c6db4e8abde057281928706852ea99a0338258c07fb7fa4b3e108ecafee5b4",
+   "caption": "LEhollis, head and shoulders, lips pressed together, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 858953195 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "mouth_F-teeth",
+   "group": "mouth",
+   "file": "sheets/hollis_mouth_F-teeth__v2_s256061602.png",
+   "sha256": "df4799806893a0fa0cce7cd3215f0016021668c7df4cbf58a77f18ce3015c107",
+   "caption": "LEhollis, head and shoulders, upper teeth on the lower lip, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 256061602 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "mouth_L-tongue",
+   "group": "mouth",
+   "file": "sheets/hollis_mouth_L-tongue__v2_s1788807711.png",
+   "sha256": "fc09decdb1f6d4b0ca70d40907813a8996613ff4b927191ceb940e0a12d8aaec",
+   "caption": "LEhollis, head and shoulders, tongue raised behind the upper teeth, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1788807711 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  },
+  {
+   "view": "mouth_rest-smile",
+   "group": "mouth",
+   "file": "sheets/hollis_mouth_rest-smile__v2_s1989512748.png",
+   "sha256": "ddfb69de557964ad54581578aead99b35c648385bb5c1f0063041237b3c9125e",
+   "caption": "LEhollis, head and shoulders, gentle closed smile, plain grey background",
+   "produced_by": "qwen_image_edit_2511_fp8mixed seed 1989512748 steps 20 cfg 2.5 denoise 0.75 src hollis_head_ref.png"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "who": "mosh",
+ "thr": 8.0,
+ "accept": 4.0,
+ "ref_garment": "#ECB358",
+ "flagged_first_pass": {
+  "expr_05_smug": 11.9,
+  "expr_09_excited": 13.8,
+  "expr_10_confused": 9.1,
+  "expr_13_smirking": 32.2,
+  "mouth_A-open": 23.5,
+  "mouth_E-wide": 28.5,
+  "mouth_F-teeth": 18.8,
+  "pose_00_running": 18.6,
+  "pose_09_sitting": 17.6,
+  "turn_34": 10.8,
+  "turn_front": 26.8
+ },
+ "views": {
+  "expr_05_smug": [
+   {
+    "take": 1,
+    "file": "mosh_expr_05_smug__rr1_s1785627917.png",
+    "dE": 3.3
+   }
+  ],
+  "expr_09_excited": [
+   {
+    "take": 1,
+    "file": "mosh_expr_09_excited__rr1_s1198937643.png",
+    "dE": 3.3
+   }
+  ],
+  "expr_10_confused": [
+   {
+    "take": 1,
+    "file": "mosh_expr_10_confused__rr1_s1072482140.png",
+    "dE": 22.1
+   },
+   {
+    "take": 2,
+    "file": "mosh_expr_10_confused__rr2_s892344229.png",
+    "dE": 14.0
+   },
+   {
+    "take": 3,
+    "file": "mosh_expr_10_confused__rr3_s30926397.png",
+    "dE": 0.7
+   }
+  ],
+  "expr_13_smirking": [
+   {
+    "take": 1,
+    "file": "mosh_expr_13_smirking__rr1_s1355765700.png",
+    "dE": 15.8
+   },
+   {
+    "take": 2,
+    "file": "mosh_expr_13_smirking__rr2_s1121647557.png",
+    "dE": 26.4
+   },
+   {
+    "take": 3,
+    "file": "mosh_expr_13_smirking__rr3_s7656074.png",
+    "dE": 19.5
+   }
+  ],
+  "mouth_A-open": [
+   {
+    "take": 1,
+    "file": "mosh_mouth_A-open__rr1_s1246307593.png",
+    "dE": 18.7
+   },
+   {
+    "take": 2,
+    "file": "mosh_mouth_A-open__rr2_s286859527.png",
+    "dE": 10.7
+   },
+   {
+    "take": 3,
+    "file": "mosh_mouth_A-open__rr3_s826070371.png",
+    "dE": 20.9
+   }
+  ],
+  "mouth_E-wide": [
+   {
+    "take": 1,
+    "file": "mosh_mouth_E-wide__rr1_s493786149.png",
+    "dE": 19.4
+   },
+   {
+    "take": 2,
+    "file": "mosh_mouth_E-wide__rr2_s551402576.png",
+    "dE": 19.7
+   },
+   {
+    "take": 3,
+    "file": "mosh_mouth_E-wide__rr3_s567204007.png",
+    "dE": 4.8
+   }
+  ],
+  "mouth_F-teeth": [
+   {
+    "take": 1,
+    "file": "mosh_mouth_F-teeth__rr1_s833370478.png",
+    "dE": 7.7
+   },
+   {
+    "take": 2,
+    "file": "mosh_mouth_F-teeth__rr2_s2004976768.png",
+    "dE": 20.6
+   },
+   {
+    "take": 3,
+    "file": "mosh_mouth_F-teeth__rr3_s1275227846.png",
+    "dE": 21.3
+   }
+  ],
+  "pose_00_running": [
+   {
+    "take": 1,
+    "file": "mosh_pose_00_running__rr1_s351374383.png",
+    "dE": 21.1
+   },
+   {
+    "take": 2,
+    "file": "mosh_pose_00_running__rr2_s845065808.png",
+    "dE": 25.3
+   },
+   {
+    "take": 3,
+    "file": "mosh_pose_00_running__rr3_s630834482.png",
+    "dE": 22.0
+   }
+  ],
+  "pose_09_sitting": [
+   {
+    "take": 1,
+    "file": "mosh_pose_09_sitting__rr1_s856584559.png",
+    "dE": 24.5
+   }
+  ]
+ }
+}

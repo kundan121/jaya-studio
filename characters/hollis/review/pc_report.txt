@@ -1,0 +1,85 @@
+hollis cardigan in approved pick: median #2E442F  key-light #4C7049  shade #293B29  hue 144 deg  chroma 17  (area 16%)
+flag DRIFT if dE_lit > 8.0 or |dh| > 6.0 deg   [PROVISIONAL]
+image                                          lit       area  dE_lit     dh  dE_med  flag
+hollis_expr_00_happy__v2_s1416954398.png       #4B7148    12%     1.4   -3.5    20.7  
+hollis_expr_01_sad__v2_s1570736108.png         #4A7048    12%     1.0   -3.5    20.0  
+hollis_expr_02_angry__v2_s1754562819.png       #4B6F47    12%     0.8   -3.5    19.4  
+hollis_expr_03_surprised__v2_s1162939083.png   #4A7048    12%     1.0   -2.9    20.4  
+hollis_expr_03_surprised__v2_s1596688205.png   #4A7048    12%     1.0   -2.2    19.8  
+hollis_expr_03_surprised__v2_s1670537053.png   #5F7F5F     6%     8.1    1.0    10.9  DRIFT
+hollis_expr_04_scared__v2_s1942081508.png      #4A7049    12%     0.8   -2.2    19.8  
+hollis_expr_05_smug__v2_s326379869.png         #4A6F47    12%     0.9   -3.5    20.0  
+hollis_expr_06_embarrassed__v2_s2099239615.png #4A6F49    13%     0.8   -2.8    19.7  
+hollis_expr_06_embarrassed__v2_s897485241.png  #4B6F48    12%     0.4   -3.5    19.4  
+hollis_expr_06_embarrassed__v2_s96248771.png   #4B7048    12%     0.7   -3.5    20.0  
+hollis_expr_07_bored__v2_s938789279.png        #4C704A    12%     0.6   -3.4    20.0  
+hollis_expr_08_sleepy__v2_s1961064984.png      #496F47    12%     1.2   -3.5    19.7  
+hollis_expr_08_sleepy__v2_s2076033732.png      #456846    12%     4.1   -0.5    13.8  
+hollis_expr_08_sleepy__v2_s851487447.png       #4A6F48    12%     0.6   -2.9    19.4  
+hollis_expr_09_excited__v2_s841096846.png      #4B6F47    12%     0.8   -3.5    19.4  
+hollis_expr_10_confused__v2_s1523365819.png    #4B7048    12%     0.7   -3.5    19.7  
+hollis_expr_11_disgusted__v2_s1844439346.png   #4A7147    12%     2.1   -2.9    20.7  
+hollis_expr_12_determined__v2_s1654253218.png  #436950    12%     8.5    8.8    14.8  DRIFT
+hollis_expr_12_determined__v2_s1701915851.png  #4C714B    12%     0.8   -2.2    19.8  
+hollis_expr_12_determined__v2_s992329140.png   #4A6F47    12%     0.9   -3.5    20.0  
+hollis_expr_13_smirking__v2_s1837223722.png    #4C7148    12%     1.2   -3.5    21.0  
+hollis_expr_14_crying__v2_s363449362.png       #4A7047    12%     1.4   -3.5    20.0  
+hollis_expr_15_laughing__v2_s1081003843.png    #4A6F47    12%     0.9   -3.5    19.4  
+hollis_expr_15_laughing__v2_s2003090182.png    #4A7249    12%     2.0   -2.3    20.8  
+hollis_expr_15_laughing__v2_s2133677753.png    #4B7148    12%     1.4   -3.5    20.7  
+hollis_hands__v2_s1499287763.png               #4C6E48    16%     1.1    0.2     0.8  
+hollis_hands__v2_s983035374.png                #496B45    18%     2.0   -3.7    13.2  
+hollis_master_nostripe2_s1218365234.png        #4A7047    16%     1.4    1.2     1.0  
+hollis_master_nostripe2_s647224713.png         #4B6F47    16%     0.8    1.3     0.7  
+hollis_master_nostripe_s1065756623.png         #486D45    16%     1.5    2.5     1.7  
+hollis_master_nostripe_s1504181336.png         #4A6F47    16%     0.9   -0.0     0.4  
+hollis_master_nostripe_s341978100.png          #4C7048    16%     0.6    0.0     0.0  
+hollis_master_nostripe_s360718911.png          #4A6E47    16%     0.8    1.3     0.7  
+hollis_master_nostripe_s755254610.png          #4A6F47    16%     0.9    0.1     1.1  
+hollis_master_nostripe_s962688238.png          #4A6F47    16%     0.9    1.3     0.7  
+hollis_mouth_A-open__v2_s1622390619.png        #4E724B    12%     0.8   -2.8    20.0  
+hollis_mouth_E-wide__v2_s1124929769.png        #4B6C46    12%     1.9   -4.2    18.3  
+hollis_mouth_F-teeth__v2_s256061602.png        #4A7048    12%     1.0   -2.9    20.4  
+hollis_mouth_L-tongue__v2_s1788807711.png      #4A7148    12%     1.6   -2.9    20.4  
+hollis_mouth_M-pressed__v2_s858953195.png      #496D48    12%     1.6   -2.2    17.5  
+hollis_mouth_O-round__v2_s1017995958.png       #4C7149    12%     0.7   -3.4    20.0  
+hollis_mouth_closed__v2_s987581574.png         #4A6F47    12%     0.9   -2.9    19.4  
+hollis_mouth_rest-smile__v2_s1989512748.png    #4A7048    12%     1.0   -3.5    20.0  
+hollis_pose_00_running__v2_s1042563809.png     #476A44    11%     2.4    0.1     1.4  
+hollis_pose_00_running__v2_s1084402534.png     #476A45     9%     2.5   -0.1     1.4  
+hollis_pose_01_jumping__v2_s1141453057.png     #466944     9%     2.9   -0.1     0.9  
+hollis_pose_01_jumping__v2_s268778903.png      #215132    10%    14.2    6.6     9.7  DRIFT
+hollis_pose_02_falling__v2_s1268721667.png     #405A3E    12%    10.7   -5.9     3.0  DRIFT
+hollis_pose_02_falling__v2_s263217922.png      #476943     9%     2.8   -1.1     0.5  
+hollis_pose_03_slipping__v2_s1890778809.png    #456843    11%     3.3   -3.0    11.0  
+hollis_pose_03_slipping__v2_s1934962291.png    #274A2E    11%    16.3    2.4     7.4  DRIFT
+hollis_pose_04_sneaking__v2_s1410660542.png    #426642    27%     4.2   -1.6    16.1  
+hollis_pose_04_sneaking__v2_s1759064249.png    #486B46    11%     2.2   -2.9    15.9  
+hollis_pose_05_pointing__v2_s1575071217.png    #466943     9%     2.8    0.0     2.2  
+hollis_pose_05_pointing__v2_s461249311.png     #395438    11%    12.6    1.2     1.4  DRIFT
+hollis_pose_06_shrugging__v2_s1733974151.png   #466842    11%     3.2    1.3     2.8  
+hollis_pose_06_shrugging__v2_s180082076.png    #476843    13%     3.3    0.0     2.2  
+hollis_pose_06_shrugging__v2_s209647889.png    #456742    13%     3.6    1.3     3.2  
+hollis_pose_06_shrugging__v2_s88018811.png     #496C46    12%     1.6    0.1     1.4  
+hollis_pose_07_facepalming__v2_s1938881064.png #466542    11%     4.9    0.2     1.0  
+hollis_pose_07_facepalming__v2_s981979317.png  #476A44    10%     2.4    1.2     1.8  
+hollis_pose_08_carrying__v2_s1157325970.png    #486B45     9%     2.0    0.2     2.1  
+hollis_pose_08_carrying__v2_s411768128.png     #486B46     8%     2.2    0.1     0.8  
+hollis_pose_09_sitting__v2_s1003738572.png     #4A6B47     9%     2.6   -1.1     1.5  
+hollis_pose_09_sitting__v2_s1082235060.png     #4B6D47     9%     1.4   -2.2     7.1  
+hollis_pose_10_lying__v2_s767103063.png        #486847     8%     4.6    1.5     1.4  
+hollis_pose_10_lying__v2_s986293744.png        #486644     8%     5.0    1.2     1.0  
+hollis_pose_11_celebrating__v2_s175582090.png  #456842    12%     3.2    0.1     1.8  
+hollis_pose_11_celebrating__v2_s981567572.png  #496A45    14%     2.6    0.1     1.8  
+hollis_turn_34__v2_s1769266115.png             #496C46     9%     1.6   -2.2     2.4  
+hollis_turn_34__v2_s735104511.png              #486A45    10%     2.6   -3.1     8.0  
+hollis_turn_back__v2_s1625073824.png           #1D3D25    17%    22.1    6.1     5.9  DRIFT
+hollis_turn_back__v2_s1653743669.png           #204026    15%    20.5    2.7     6.0  DRIFT
+hollis_turn_back__v2_s1802774523.png           #305436    17%    12.1    2.3    10.1  DRIFT
+hollis_turn_back__v2_s1802774523__pn.png       #4C7049    17%     0.0   -3.4    20.6  
+hollis_turn_back__v2_s415080134.png            #335D3C    17%     8.7    4.3    13.9  DRIFT
+hollis_turn_front__v2_s1521907574.png          #496B45    10%     2.0   -1.1     1.5  
+hollis_turn_front__v2_s1624593669.png          #496C45     9%     1.6    0.1     1.4  
+hollis_turn_side__v2_s1517973842.png           #486C47     8%     1.9   -2.1    16.9  
+hollis_turn_side__v2_s810141356.png            #486B45     9%     2.0   -1.2     2.0  
+flagged: 10 of 81

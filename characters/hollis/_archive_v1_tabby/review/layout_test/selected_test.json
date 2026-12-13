@@ -1,0 +1,79 @@
+{
+ "turn_front": "hollis_turn_front__v2_s89796454.png",
+ "turn_34": "hollis_turn_34__v2_s430266070.png",
+ "turn_side": "hollis_turn_side__v2_s215823790.png",
+ "turn_back": "hollis_turn_back__v2_s89354299.png",
+ "expr_00_happy": "hollis_expr_00_happy__v2_s1805745780.png",
+ "expr_01_sad": "hollis_expr_01_sad__v2_s2142781337.png",
+ "expr_02_angry": "hollis_expr_02_angry__v2_s684917274.png",
+ "expr_03_surprised": "hollis_expr_03_surprised__v2_s1411116119.png",
+ "expr_04_scared": "hollis_expr_04_scared__v2_s717986857.png",
+ "expr_05_smug": "hollis_expr_05_smug__v2_s41279981.png",
+ "expr_06_embarrassed": "hollis_expr_06_embarrassed__v2_s1235158536.png",
+ "expr_07_bored": "hollis_expr_07_bored__v2_s605439426.png",
+ "expr_08_sleepy": "hollis_expr_08_sleepy__v2_s1283454713.png",
+ "expr_09_excited": "hollis_expr_09_excited__v2_s1591813712.png",
+ "expr_10_confused": "hollis_expr_10_confused__v2_s420452958.png",
+ "expr_11_disgusted": "hollis_expr_11_disgusted__v2_s772907588.png",
+ "expr_12_determined": "hollis_expr_12_determined__v2_s326298776.png",
+ "expr_13_smirking": "hollis_expr_13_smirking_s2038550512.png",
+ "expr_14_crying": "hollis_expr_14_crying_s1064292889.png",
+ "expr_15_laughing": "hollis_expr_15_laughing_s1227528986.png",
+ "pose_00_running": "hollis_pose_00_running__v2_s349623373.png",
+ "pose_01_jumping": "hollis_pose_01_jumping_s787093300.png",
+ "pose_02_falling": "hollis_pose_02_falling__v2_s1685865500.png",
+ "pose_03_slipping": "hollis_pose_03_slipping__v2_s1661575364.png",
+ "pose_04_sneaking": "hollis_pose_04_sneaking_s1978802340.png",
+ "pose_05_pointing": "hollis_pose_05_pointing_s1182471878.png",
+ "pose_06_shrugging": "hollis_pose_06_shrugging_s1443499059.png",
+ "pose_07_facepalming": "hollis_pose_07_facepalming_s1768912246.png",
+ "pose_08_carrying": "hollis_pose_08_carrying_s369217654.png",
+ "pose_09_sitting": "hollis_pose_09_sitting_s1704194951.png",
+ "pose_10_lying": "hollis_pose_10_lying_s1654065445.png",
+ "pose_11_celebrating": "hollis_pose_11_celebrating_s732637480.png",
+ "hands": "hollis_hands__v2_s377626227.png",
+ "mouth_closed": "hollis_mouth_closed_s1721326146.png",
+ "mouth_A-open": "hollis_mouth_A-open_s1417806575.png",
+ "mouth_E-wide": "hollis_mouth_E-wide_s1525753677.png",
+ "mouth_O-round": "hollis_mouth_O-round_s337290634.png",
+ "mouth_M-pressed": "hollis_mouth_M-pressed_s237141710.png",
+ "mouth_F-teeth": "hollis_mouth_F-teeth_s1793098570.png",
+ "mouth_L-tongue": "hollis_mouth_L-tongue_s356218330.png",
+ "mouth_rest-smile": "hollis_mouth_rest-smile_s1192632734.png",
+ "_dos": [
+  [
+   "turn_front",
+   "Right: approved colours, symmetric face, bare feet"
+  ],
+  [
+   "expr_02_angry",
+   "Right: head and shoulders, same face, same colours"
+  ],
+  [
+   "pose_00_running",
+   "Right: full body in frame"
+  ],
+  [
+   "hands",
+   "Right: five digits, fur colour"
+  ]
+ ],
+ "_donts": [
+  [
+   "hollis_mouth_M-pressed__rr2_s1010420072.png",
+   "Wrong: colour drift, dE 23 from the approved hoodie or cardigan"
+  ],
+  [
+   "hollis_mouth_M-pressed__rr1_s1198490620.png",
+   "Wrong: colour drift, dE 22 from the approved hoodie or cardigan"
+  ],
+  [
+   "hollis_turn_back__rr2_s1451497622.png",
+   "Wrong: colour drift, dE 21 from the approved hoodie or cardigan"
+  ],
+  [
+   "hollis_turn_back__rr1_s507785427.png",
+   "Wrong: colour drift, dE 20 from the approved hoodie or cardigan"
+  ]
+ ]
+}

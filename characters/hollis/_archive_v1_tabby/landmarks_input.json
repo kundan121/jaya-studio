@@ -1,0 +1,6 @@
+{
+ "image": "hollis_turn_front__v2_s89796454.png",
+ "note": "PROVISIONAL readings from tools/grid_view.py on front take b; re-read on the creative-pass master before v1.0 is frozen",
+ "y": {"ear_tip": 92, "skull_top": 140, "eye_line": 198, "chin": 268, "shoulder": 372, "waist": 628, "hem": 890, "crotch": 933, "sole": 1472},
+ "x": {"head_left": 367, "head_right": 573, "eye_l_outer": 407, "eye_l_inner": 450, "eye_r_inner": 492, "eye_r_outer": 535, "shoulder_left": 326, "shoulder_right": 611, "body_left": 229, "body_right": 706}
+}

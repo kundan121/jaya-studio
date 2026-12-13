@@ -1,0 +1,9 @@
+# JAY-9: character LoRA checkpoints under test (Edit-2511, musubi). Loaded only by the checkpoint-test server (port 8196),
+# together with the main extra_model_paths.yaml. Checkpoints that pass QA are copied to models\loras when picked.
+lora_ckpt:
+  base_path: D:/studio_media/lora/
+  loras: |
+    hollis/edit2511
+    mosh/edit2511
+    mosh/edit2511_v2c
+    mosh/edit2511_v2d

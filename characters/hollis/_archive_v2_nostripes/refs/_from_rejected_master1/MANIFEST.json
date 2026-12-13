@@ -1,0 +1,54 @@
+{
+ "pick": "hollis_c036_s1250669528.png",
+ "pick_size": [
+  928,
+  1152
+ ],
+ "pick_sha256": "68878f0e40e44a2bd8ac7cbf79bae02578b2ae154f806bc91e328d583011522c",
+ "source": "hollis_c036_nostripes_s1504181336.png",
+ "source_sha256": "dcb5710c19a59c4b2f0b70180d7fbc6d4d94f504cf181b9c9af8547ec4eee477",
+ "derived": {
+  "hollis_head_ref.png": {
+   "op": "crop+resize",
+   "box": [
+    252,
+    15,
+    782,
+    545
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "sha256": "b4c3268ce6d1931002e6f01184f9269e71b200a502eadbe9a30ded9344e15266"
+  },
+  "hollis_full_ref.png": {
+   "op": "pad-bottom",
+   "pad_px": 380,
+   "fill_rgb": [
+    231,
+    230,
+    230
+   ],
+   "size": [
+    928,
+    1532
+   ],
+   "sha256": "9844a3c814914a2e84830c599ffffba485d5cc29c1ccb2e7871482b5e3fd6ff5"
+  },
+  "hollis_land_ref.png": {
+   "op": "shrink-onto-wide-canvas",
+   "from": "hollis_full_ref.png",
+   "size": [
+    1536,
+    928
+   ],
+   "fill_rgb": [
+    228,
+    229,
+    226
+   ],
+   "sha256": "387f1a99f0393fd317b34f91a295877e7b01b83d2f168e3f9235e99c7c8405e2"
+  }
+ }
+}

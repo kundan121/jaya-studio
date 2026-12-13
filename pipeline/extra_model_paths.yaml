@@ -1,0 +1,19 @@
+studio:
+  base_path: D:/studio_media/models/
+  checkpoints: checkpoints
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  clip: text_encoders
+  vae: vae
+  loras: loras
+  upscale_models: upscale_models
+  latent_upscale_models: latent_upscale_models
+  clip_vision: clip_vision
+  frame_interpolation: frame_interpolation
+# JAY-83 (owner card eb9ea434, 8 Dec 2026): the round-2 winners (LTX-2.5 distilled, Wan 2.2 Q8, RelayVSR, SenseNova) were copied to
+# D:\studio_media\models and sha256-verified, so production no longer reads C:\work. The C:\work copies stay until the owner approves removing them.
+# JAY-119 (owner card ce63febb, 12 Dec 2026): D: ran out of space, so ltx-2.5-22b-dev-transformer-bf16 (39.1 GB) was moved
+# to E: and sha256-verified (792A2BAD...7584). The D: copy was removed after the match, as approved.
+overflow:
+  base_path: E:/studio_media_overflow/models/
+  diffusion_models: diffusion_models

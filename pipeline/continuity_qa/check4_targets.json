@@ -1,0 +1,92 @@
+{
+ "created": "2026-12-07 23:58:57",
+ "method": "JAY-74 card 59413413: mean of check 4's reading of the front master over crops full, pad8, pad60, pad150",
+ "vlm_model": "qwen4:latest",
+ "vlm_digest": "2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+ "prop4_sha256": "2eee777974a7b90f65bd7e2561f2593efbbfa5b739d1ac1d8ff5a4f4c452b7d9",
+ "vlm_sha256": "67806226215423ac9b44bd73d77d2283ddf71c51ce6688c19ae561762bd78659",
+ "leads": {
+  "hollis": {
+   "master": "D:\\youtube_channel\\characters\\hollis\\sheets\\hollis_turn_front__v2_s89796454.png",
+   "master_sha256": "60b6c884b78abfdd6912ff780b05edbc5d5d4bc5fcc50bcb36a62f57c876d479",
+   "crops": {
+    "full": {
+     "heads_tall": 7.6123,
+     "body_width_over_figure": 0.3503,
+     "shoulder_width_over_head_width": 1.5507
+    },
+    "pad8": {
+     "heads_tall": 7.3524,
+     "body_width_over_figure": 0.3468,
+     "shoulder_width_over_head_width": 1.5314
+    },
+    "pad60": {
+     "heads_tall": 7.7026,
+     "body_width_over_figure": 0.349,
+     "shoulder_width_over_head_width": 1.2285
+    },
+    "pad150": {
+     "heads_tall": 7.66,
+     "body_width_over_figure": 0.3488,
+     "shoulder_width_over_head_width": 1.4245
+    }
+   },
+   "targets": {
+    "heads_tall": 7.5818,
+    "body_width_over_figure": 0.3487,
+    "shoulder_width_over_head_width": 1.4338
+   },
+   "hand_measured_proportions_json": {
+    "heads_tall": 7.8409,
+    "body_width_over_figure": 0.3457,
+    "shoulder_width_over_head_width": 1.3835
+   },
+   "spread": {
+    "heads_tall": 0.0476,
+    "body_width_over_figure": 0.0101,
+    "shoulder_width_over_head_width": 0.2623
+   }
+  },
+  "mosh": {
+   "master": "D:\\youtube_channel\\characters\\mosh\\sheets\\mosh_turn_front__v2_s961242221.png",
+   "master_sha256": "f8920bc2f089bef4102e50d82be3025030c3489efdf24a296f06ea34b19c789a",
+   "crops": {
+    "full": {
+     "heads_tall": 4.7094,
+     "body_width_over_figure": 0.6484,
+     "shoulder_width_over_head_width": 1.6647
+    },
+    "pad8": {
+     "heads_tall": 4.7386,
+     "body_width_over_figure": 0.645,
+     "shoulder_width_over_head_width": 1.8024
+    },
+    "pad60": {
+     "heads_tall": 4.5866,
+     "body_width_over_figure": 0.6483,
+     "shoulder_width_over_head_width": 1.7923
+    },
+    "pad150": {
+     "heads_tall": 4.5099,
+     "body_width_over_figure": 0.6469,
+     "shoulder_width_over_head_width": 1.5163
+    }
+   },
+   "targets": {
+    "heads_tall": 4.6361,
+    "body_width_over_figure": 0.6472,
+    "shoulder_width_over_head_width": 1.6939
+   },
+   "hand_measured_proportions_json": {
+    "heads_tall": 4.7685,
+    "body_width_over_figure": 0.6467,
+    "shoulder_width_over_head_width": 1.3595
+   },
+   "spread": {
+    "heads_tall": 0.0507,
+    "body_width_over_figure": 0.0053,
+    "shoulder_width_over_head_width": 0.1887
+   }
+  }
+ }
+}

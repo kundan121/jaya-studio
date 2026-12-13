@@ -1,0 +1,36 @@
+# Channel A starter blocklist: franchise, studio and character names that must never appear
+# in prompts, scripts, titles, tags or file names. Case-insensitive substring match.
+# Extend this list as the writers' room finds new risks.
+tom and jerry
+looney
+disney
+pixar
+dreamworks
+hanna-barbera
+warner
+nickelodeon
+cartoon network
+garfield
+sylvester
+felix the cat
+talking tom
+regular show
+rigby
+meeko
+rocket raccoon
+guardians of the galaxy
+over the hedge
+milo murphy
+sly cooper
+the raccoons
+ghibli
+pokemon
+hello kitty
+sanrio
+friends pivot
+roadrunner
+wile e
+acme
+scratchy
+moshi monsters
+moshi

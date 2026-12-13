@@ -1,0 +1,22 @@
+# Jaya AI Animation Studio: files git must never track.
+# Local agent settings (may hold per-machine permissions).
+.claude/settings.local.json
+# Secrets, if any ever appear (credentials belong in Paperclip secrets).
+.env
+.env.*
+*.pem
+*.key
+# Logs and caches.
+*.err
+*.out
+*.log
+__pycache__/
+*.pyc
+# Large media never lives here (models, renders, training data are on D:\studio_media).
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.mp4
+*.webm
+*.wav

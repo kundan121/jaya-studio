@@ -1,0 +1,10 @@
+# JAY-107: model paths for the MiniMax H3 EVALUATION-ONLY test server (port 8194) only.
+# H3 is excluded for production (plan 5.2); its weights live only in C:\work\studio_media_r2\eval_h3\models.
+# No other server may load this file.
+h3_eval:
+  base_path: C:/work/studio_media_r2/eval_h3/models/
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  clip: text_encoders
+  vae: vae
+  loras: loras

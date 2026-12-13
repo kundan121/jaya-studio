@@ -1,0 +1,2 @@
+5515dab695b4c4158914f58ab66f0206ce7b5a483d51aef5a20bc5a88a3ba9df  hollis_c036_nostripes_s360718911.png
+68878f0e40e44a2bd8ac7cbf79bae02578b2ae154f806bc91e328d583011522c  ../approved_pick/hollis_c036_s1250669528.png  (approved pick, for reference)

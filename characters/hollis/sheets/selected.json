@@ -1,0 +1,80 @@
+{
+ "turn_front": "hollis_turn_front__v2_s89796454.png",
+ "turn_34": "hollis_turn_34__v2_s430266070.png",
+ "turn_side": "hollis_turn_side__v2_s215823790.png",
+ "turn_back": "hollis_turn_back__v2_s89354299.png",
+ "hands": "hollis_hands__v2_s377626227.png",
+ "pose_00_running": "hollis_pose_00_running__v2_s349623373.png",
+ "pose_01_jumping": "hollis_pose_01_jumping_s787093300.png",
+ "pose_04_sneaking": "hollis_pose_04_sneaking_s1978802340.png",
+ "pose_09_sitting": "hollis_pose_09_sitting__v2_s2041241456.png",
+ "expr_00_happy": "hollis_expr_00_happy__v2_s1805745780.png",
+ "expr_02_angry": "hollis_expr_02_angry__v2_s684917274.png",
+ "expr_03_surprised": "hollis_expr_03_surprised__v2_s1009593809.png",
+ "expr_04_scared": "hollis_expr_04_scared__v2_s717986857.png",
+ "expr_05_smug": "hollis_expr_05_smug__v2_s41279981.png",
+ "expr_07_bored": "hollis_expr_07_bored__v2_s605439426.png",
+ "expr_09_excited": "hollis_expr_09_excited__v2_s1591813712.png",
+ "expr_10_confused": "hollis_expr_10_confused__v2_s420452958.png",
+ "expr_11_disgusted": "hollis_expr_11_disgusted__v2_s772907588.png",
+ "expr_13_smirking": "hollis_expr_13_smirking__v2_s1375322231.png",
+ "expr_14_crying": "hollis_expr_14_crying__v2_s445846554.png",
+ "expr_15_laughing": "hollis_expr_15_laughing__v2_s318826242.png",
+ "expr_06_embarrassed": "hollis_expr_06_embarrassed__v2_s166330190.png",
+ "expr_08_sleepy": "hollis_expr_08_sleepy__v2_s419523278.png",
+ "expr_01_sad": "hollis_expr_01_sad__v2_s684341910.png",
+ "expr_12_determined": "hollis_expr_12_determined__v2_s989959875.png",
+ "pose_02_falling": "hollis_pose_02_falling__v2_s1951639726.png",
+ "pose_03_slipping": "hollis_pose_03_slipping__v2_s1661575364.png",
+ "pose_05_pointing": "hollis_pose_05_pointing__v2_s1613459755.png",
+ "pose_06_shrugging": "hollis_pose_06_shrugging__v2_s1248304123.png",
+ "pose_07_facepalming": "hollis_pose_07_facepalming__v2_s203781125.png",
+ "pose_10_lying": "hollis_pose_10_lying__v2_s340152383__pn.png",
+ "_dos": [
+  [
+   "turn_front",
+   "Right: front view in your approved colours, symmetric face, bare feet"
+  ],
+  [
+   "expr_02_angry",
+   "Right: head and shoulders, same face and markings, same cardigan green"
+  ],
+  [
+   "pose_03_slipping",
+   "Right: full body in frame, bare feet, no props, cardigan stays open"
+  ],
+  [
+   "pose_10_lying",
+   "Right: lying pose, whole body in frame, bare feet, tail visible"
+  ]
+ ],
+ "_donts": [
+  [
+   "hollis_turn_back__rr2_s1451497622.png",
+   "Wrong: cardigan drifted toward emerald (dE 21 from your approved pick)"
+  ],
+  [
+   "hollis_pose_02_falling_s1151647999.png",
+   "Wrong: black shoes. She is always barefoot"
+  ],
+  [
+   "hollis_expr_06_embarrassed__v2_s1235158536.png",
+   "Wrong: one ear flopped sideways. Ears match left and right"
+  ],
+  [
+   "hollis_pose_03_slipping_s532251446.png",
+   "Wrong: an invented banana peel and a shoe. Props come from the script only"
+  ]
+ ],
+ "_notes": "Of the 12 pose views, 10 are second-pass takes (full body in frame, no props except a plain box and a chair) and 2 are first-pass takes that passed the same checks (jumping, sneaking). All 16 expressions and all 8 mouth shapes are head-and-shoulders takes made from the same crop of your pick, so framing and head size match. The lying pose view is a garment-colour-corrected copy of an AI take, because the colour had drifted. Only the garment colour changed. The original is kept and the change is logged in `sheets\\palette_norm.jsonl`. Takes that showed shoes, striped feet, a banana peel, extra eyes or a drifted colour were rejected. The reasons are on sheet 5, and nothing was deleted.",
+ "pose_08_carrying": "hollis_pose_08_carrying__v2_s163794572.png",
+ "pose_11_celebrating": "hollis_pose_11_celebrating__v2_s1401483823.png",
+ "mouth_closed": "hollis_mouth_closed__v2_s1995123383.png",
+ "mouth_A-open": "hollis_mouth_A-open__v2_s53949565.png",
+ "mouth_E-wide": "hollis_mouth_E-wide__v2_s1983605757.png",
+ "mouth_O-round": "hollis_mouth_O-round__v2_s1077878503.png",
+ "mouth_M-pressed": "hollis_mouth_M-pressed__v2_s486642014.png",
+ "mouth_F-teeth": "hollis_mouth_F-teeth__v2_s868670061.png",
+ "mouth_L-tongue": "hollis_mouth_L-tongue__v2_s1450683585.png",
+ "mouth_rest-smile": "hollis_mouth_rest-smile__v2_s91210469.png"
+}

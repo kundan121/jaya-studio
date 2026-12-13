@@ -1,0 +1,67 @@
+{
+ "who": "hollis",
+ "image": "hollis_turn_front__v2_s1521907574.png",
+ "image_sha256": "855ffc27853515d9d606f00dd377eff61d553d03543a47b0101ec11a6b9d1763",
+ "input": {
+  "image": "hollis_turn_front__v2_s1521907574.png",
+  "note": "PROVISIONAL readings (1 Dec 2026, rev 2 stripe-free) from tools/grid_view.py on front take a; ear_tip and sole from a background mask, the rest by eye (+-4 px). Re-read on the creative-pass master before v1.0 is frozen",
+  "y": {
+   "ear_tip": 74,
+   "skull_top": 123,
+   "eye_line": 188,
+   "chin": 268,
+   "shoulder": 372,
+   "waist": 634,
+   "hem": 940,
+   "crotch": 945,
+   "sole": 1503
+  },
+  "x": {
+   "head_left": 378,
+   "head_right": 566,
+   "eye_l_outer": 408,
+   "eye_l_inner": 456,
+   "eye_r_inner": 492,
+   "eye_r_outer": 539,
+   "shoulder_left": 325,
+   "shoulder_right": 619,
+   "body_left": 241,
+   "body_right": 700
+  }
+ },
+ "metrics": {
+  "figure_height_px": 1429.0,
+  "heads_tall": 7.366,
+  "head_height_over_figure": 0.1358,
+  "head_width_over_skull_height": 1.2966,
+  "ear_height_over_head": 0.2526,
+  "eye_line_from_chin_over_skull": 0.5517,
+  "eye_gap_over_eye_width": 0.7579,
+  "shoulder_width_over_head_width": 1.5638,
+  "body_width_over_head_width": 2.4415,
+  "body_width_over_figure": 0.3212,
+  "shoulder_line_from_top": 0.2085,
+  "waist_from_top": 0.3919,
+  "hem_from_top": 0.606,
+  "crotch_from_top": 0.6095,
+  "leg_length_over_figure": 0.3905
+ },
+ "definitions": {
+  "figure_height_px": "ear tip to sole, pixels of the measured image",
+  "heads_tall": "figure height / head height (ear tip to chin)",
+  "head_height_over_figure": "head height (ear tip to chin) / figure height",
+  "head_width_over_skull_height": "head width (cheek tuft to cheek tuft) / skull height (top of skull to chin)",
+  "ear_height_over_head": "ear height above the skull / head height (ear tip to chin)",
+  "eye_line_from_chin_over_skull": "eye line height above the chin / skull height",
+  "eye_gap_over_eye_width": "gap between the inner eye corners / mean eye width",
+  "shoulder_width_over_head_width": "shoulder width (garment, at the shoulder line) / head width",
+  "body_width_over_head_width": "widest garment width (sleeves / belly included) / head width",
+  "body_width_over_figure": "widest garment width / figure height",
+  "shoulder_line_from_top": "shoulder line, fraction of figure height from the ear tip",
+  "waist_from_top": "waistband / belt line, fraction of figure height from the ear tip",
+  "hem_from_top": "garment hem, fraction of figure height from the ear tip",
+  "crotch_from_top": "crotch / leg split, fraction of figure height from the ear tip",
+  "leg_length_over_figure": "crotch (or hem, if the crotch is hidden) to sole / figure height"
+ },
+ "qa_tolerance_default": 0.1
+}

@@ -1,0 +1,25 @@
+{
+ "what": "Stripe-free master: the user's approved pick with every stripe, spot and dark marking removed (Story Bible 3.1: one warm single tone).",
+ "decision": "User answered 'Follow the Story Bible: no stripes' on the JAY-16 review card, 2026-12-01.",
+ "approved_pick": "hollis_c036_s1250669528.png",
+ "approved_pick_sha256": "68878f0e40e44a2bd8ac7cbf79bae02578b2ae154f806bc91e328d583011522c",
+ "master": "hollis_c036_nostripes_s360718911.png",
+ "master_sha256": "5515dab695b4c4158914f58ab66f0206ce7b5a483d51aef5a20bc5a88a3ba9df",
+ "made_by": "Qwen-Image-Edit-2511 fp8 (Apache-2.0), tool hollis_nostripes_master.py -> edit_view2.py",
+ "take": {
+  "file": "hollis_master_nostripe_s360718911.png",
+  "seed": 360718911,
+  "model": "qwen_image_edit_2511_fp8mixed",
+  "steps": 20,
+  "cfg": 2.5,
+  "denoise": 1.0,
+  "sampler": "euler/simple",
+  "source": "hollis_c036_s1250669528.png",
+  "instruction": "Remove every stripe, spot and dark marking from this cat character. All of her fur becomes one plain, smooth, even, warm oatmeal-tan colour, the same tan as the fur on her arms and hands: the forehead, cheeks, face, neck, outer ears and the whole tail. The tail has no rings, no stripes and no dark tip: it is plain oatmeal-tan from the base to the tip. The ears have plain tan outer edges and tips and keep their blush-pink inner ears. Keep everything else exactly the same: the same pale lime-green eyes with slit pupils and the same black eyeliner wings, the same pink nose and whiskers, the same calm closed-mouth smile, the same pose and framing, the same white collared shirt, the same dark forest-green open cardigan, the same black trousers, the same painterly 2D style and the same plain light grey background.",
+  "negative": "stripes, tabby markings, spots, rings on the tail, dark tail tip, dark ear tips, dark patches, two-tone fur, blurry, text, letters, writing, watermark, extra limbs, deformed hands, different outfit, different colours, oversaturated, neon",
+  "port": 8188,
+  "tool": "edit_view2"
+ },
+ "chosen_because": "Best match to the approved pick's face: iris colour dE 3.4 (lime, not pale), same large round eyes with the black wing, calm closed 'w' mouth with a faint smile, plain oatmeal fur on face, ears, neck, hands and tail, cardigan key-light dE 0.8 from the pick, pose and outfit unchanged. Fur is slightly lighter than the pick's lit fur (hands #D1B087 vs #CCA988, dE 4.7); the palette is re-measured on this master. Rejected: s1504181336 (iris dE 17.1, pale), s341978100 (thick eyeliner changes her look), round-2 eye-lock prompt made the eyes paler (iris dE 26-28).",
+ "promoted_utc": "2026-12-01T04:21:23Z"
+}

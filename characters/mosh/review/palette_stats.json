@@ -1,0 +1,914 @@
+{
+ "who": "mosh",
+ "summary": {
+  "pass1": {
+   "n": 42,
+   "passed": 32,
+   "failed": 10,
+   "max_dE_passed": 7.79,
+   "min_dE_failed": 10.23,
+   "max_dE_failed": 34.26
+  },
+  "v2": {
+   "n": 60,
+   "passed": 58,
+   "failed": 2,
+   "max_dE_passed": 7.59,
+   "min_dE_failed": 8.0,
+   "max_dE_failed": 11.69
+  },
+  "rr": {
+   "n": 21,
+   "passed": 4,
+   "failed": 17,
+   "max_dE_passed": 5.37,
+   "min_dE_failed": 9.54,
+   "max_dE_failed": 27.35
+  },
+  "pn": {
+   "n": 2,
+   "passed": 2,
+   "failed": 0,
+   "max_dE_passed": 1.55,
+   "min_dE_failed": null,
+   "max_dE_failed": null
+  }
+ },
+ "rows": [
+  {
+   "file": "mosh_expr_00_happy__v2_s1290459538.png",
+   "kind": "v2",
+   "dE": 1.59,
+   "dh": 0.25,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_00_happy_s1113706145.png",
+   "kind": "pass1",
+   "dE": 0.88,
+   "dh": -0.46,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_01_sad__v2_s711187755.png",
+   "kind": "v2",
+   "dE": 2.24,
+   "dh": 0.08,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_01_sad_s809365873.png",
+   "kind": "pass1",
+   "dE": 0.62,
+   "dh": -0.53,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_02_angry__dn65_s777001.png",
+   "kind": "pass1",
+   "dE": 1.56,
+   "dh": 0.23,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_02_angry__dn80_s777001.png",
+   "kind": "pass1",
+   "dE": 1.44,
+   "dh": 0.23,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_02_angry__v2_s2061254239.png",
+   "kind": "v2",
+   "dE": 1.56,
+   "dh": 0.06,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_02_angry_s33736939.png",
+   "kind": "pass1",
+   "dE": 1.47,
+   "dh": 0.68,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_03_surprised__v2_s647429251.png",
+   "kind": "v2",
+   "dE": 2.28,
+   "dh": 0.36,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_03_surprised_s1705810820.png",
+   "kind": "pass1",
+   "dE": 0.9,
+   "dh": -0.26,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_04_scared__v2_s1511630565.png",
+   "kind": "v2",
+   "dE": 1.82,
+   "dh": 0.32,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_04_scared__v2_s1513605499.png",
+   "kind": "v2",
+   "dE": 1.08,
+   "dh": 0.19,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_04_scared__v2_s83821382.png",
+   "kind": "v2",
+   "dE": 1.22,
+   "dh": 0.02,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_04_scared_s205416784.png",
+   "kind": "pass1",
+   "dE": 0.78,
+   "dh": -0.19,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_05_smug__rr1_s1785627917.png",
+   "kind": "rr",
+   "dE": 5.37,
+   "dh": 1.3,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_05_smug__v2_s1367783160.png",
+   "kind": "v2",
+   "dE": 1.13,
+   "dh": 0.71,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_05_smug_s1378593378.png",
+   "kind": "pass1",
+   "dE": 11.02,
+   "dh": 2.7,
+   "fail": true
+  },
+  {
+   "file": "mosh_expr_06_embarrassed__v2_s1080236004.png",
+   "kind": "v2",
+   "dE": 1.54,
+   "dh": 0.0,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_06_embarrassed_s653750962.png",
+   "kind": "pass1",
+   "dE": 0.81,
+   "dh": 0.24,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_07_bored__v2_s841304460.png",
+   "kind": "v2",
+   "dE": 1.81,
+   "dh": 0.59,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_07_bored_s1062493776.png",
+   "kind": "pass1",
+   "dE": 0.88,
+   "dh": 0.36,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_08_sleepy__v2_s1119275485.png",
+   "kind": "v2",
+   "dE": 1.56,
+   "dh": 0.23,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_08_sleepy__v2_s1215302342.png",
+   "kind": "v2",
+   "dE": 1.82,
+   "dh": 0.26,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_08_sleepy__v2_s1886837378.png",
+   "kind": "v2",
+   "dE": 2.16,
+   "dh": 0.47,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_08_sleepy_s860480406.png",
+   "kind": "pass1",
+   "dE": 1.31,
+   "dh": -0.54,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_09_excited__rr1_s1198937643.png",
+   "kind": "rr",
+   "dE": 3.28,
+   "dh": -0.13,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_09_excited__v2_s1792049099.png",
+   "kind": "v2",
+   "dE": 1.56,
+   "dh": 0.23,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_09_excited_s458107307.png",
+   "kind": "pass1",
+   "dE": 15.3,
+   "dh": 6.12,
+   "fail": true
+  },
+  {
+   "file": "mosh_expr_10_confused__rr1_s1072482140.png",
+   "kind": "rr",
+   "dE": 23.0,
+   "dh": 2.94,
+   "fail": true
+  },
+  {
+   "file": "mosh_expr_10_confused__rr2_s892344229.png",
+   "kind": "rr",
+   "dE": 14.68,
+   "dh": 4.29,
+   "fail": true
+  },
+  {
+   "file": "mosh_expr_10_confused__rr3_s30926397.png",
+   "kind": "rr",
+   "dE": 0.56,
+   "dh": 0.08,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_10_confused__v2_s1755978900.png",
+   "kind": "v2",
+   "dE": 1.41,
+   "dh": -0.66,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_10_confused_s1045000496.png",
+   "kind": "pass1",
+   "dE": 7.79,
+   "dh": 1.86,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_11_disgusted__v2_s2038241548.png",
+   "kind": "v2",
+   "dE": 1.94,
+   "dh": 0.06,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_11_disgusted_s1891754969.png",
+   "kind": "pass1",
+   "dE": 1.53,
+   "dh": 1.52,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_12_determined__v2_s1286271478.png",
+   "kind": "v2",
+   "dE": 1.47,
+   "dh": 0.79,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_12_determined__v2_s169775661.png",
+   "kind": "v2",
+   "dE": 2.26,
+   "dh": -0.02,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_12_determined__v2_s1998480238.png",
+   "kind": "v2",
+   "dE": 1.56,
+   "dh": 0.06,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_12_determined_s1702905942.png",
+   "kind": "pass1",
+   "dE": 0.78,
+   "dh": -0.19,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_13_smirking__rr1_s1355765700.png",
+   "kind": "rr",
+   "dE": 16.61,
+   "dh": 2.69,
+   "fail": true
+  },
+  {
+   "file": "mosh_expr_13_smirking__rr2_s1121647557.png",
+   "kind": "rr",
+   "dE": 27.35,
+   "dh": -0.37,
+   "fail": true
+  },
+  {
+   "file": "mosh_expr_13_smirking__rr3_s7656074.png",
+   "kind": "rr",
+   "dE": 20.48,
+   "dh": -0.65,
+   "fail": true
+  },
+  {
+   "file": "mosh_expr_13_smirking__v2_s1382247990.png",
+   "kind": "v2",
+   "dE": 1.08,
+   "dh": 0.19,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_13_smirking_s1617574741.png",
+   "kind": "pass1",
+   "dE": 34.26,
+   "dh": 8.35,
+   "fail": true
+  },
+  {
+   "file": "mosh_expr_14_crying__v2_s394476062.png",
+   "kind": "v2",
+   "dE": 2.34,
+   "dh": -0.32,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_14_crying_s631267624.png",
+   "kind": "pass1",
+   "dE": 0.36,
+   "dh": 0.04,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_15_laughing__v2_s1061743450.png",
+   "kind": "v2",
+   "dE": 1.44,
+   "dh": 0.23,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_15_laughing__v2_s1432822233.png",
+   "kind": "v2",
+   "dE": 2.24,
+   "dh": -0.48,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_15_laughing__v2_s744354477.png",
+   "kind": "v2",
+   "dE": 1.51,
+   "dh": -0.33,
+   "fail": false
+  },
+  {
+   "file": "mosh_expr_15_laughing_s1776838834.png",
+   "kind": "pass1",
+   "dE": 0.78,
+   "dh": -0.36,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_A-open__rr1_s1246307593.png",
+   "kind": "rr",
+   "dE": 20.63,
+   "dh": -0.58,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_A-open__rr2_s286859527.png",
+   "kind": "rr",
+   "dE": 11.15,
+   "dh": 3.57,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_A-open__rr3_s826070371.png",
+   "kind": "rr",
+   "dE": 22.17,
+   "dh": 3.07,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_A-open__v2_s137645066.png",
+   "kind": "v2",
+   "dE": 1.82,
+   "dh": 0.63,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_A-open_s395169127.png",
+   "kind": "pass1",
+   "dE": 23.96,
+   "dh": 3.41,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_E-wide__rr1_s493786149.png",
+   "kind": "rr",
+   "dE": 20.83,
+   "dh": 1.39,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_E-wide__rr2_s551402576.png",
+   "kind": "rr",
+   "dE": 20.97,
+   "dh": 1.67,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_E-wide__rr3_s567204007.png",
+   "kind": "rr",
+   "dE": 5.34,
+   "dh": -0.51,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_E-wide__v2_s323175109.png",
+   "kind": "v2",
+   "dE": 1.3,
+   "dh": 0.59,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_E-wide_s928264708.png",
+   "kind": "pass1",
+   "dE": 28.99,
+   "dh": 2.51,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_F-teeth__rr1_s833370478.png",
+   "kind": "rr",
+   "dE": 9.54,
+   "dh": 0.31,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_F-teeth__rr2_s2004976768.png",
+   "kind": "rr",
+   "dE": 22.14,
+   "dh": 1.55,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_F-teeth__rr3_s1275227846.png",
+   "kind": "rr",
+   "dE": 22.94,
+   "dh": -0.96,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_F-teeth__v2_s696018736.png",
+   "kind": "v2",
+   "dE": 1.75,
+   "dh": -0.26,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_F-teeth_s894740464.png",
+   "kind": "pass1",
+   "dE": 19.4,
+   "dh": 3.17,
+   "fail": true
+  },
+  {
+   "file": "mosh_mouth_L-tongue__v2_s1441580517.png",
+   "kind": "v2",
+   "dE": 2.52,
+   "dh": -0.86,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_L-tongue_s501525464.png",
+   "kind": "pass1",
+   "dE": 0.72,
+   "dh": 0.32,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_M-pressed__v2_s927945051.png",
+   "kind": "v2",
+   "dE": 2.75,
+   "dh": 0.36,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_M-pressed_s661164959.png",
+   "kind": "pass1",
+   "dE": 1.2,
+   "dh": -0.8,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_O-round__v2_s552649512.png",
+   "kind": "v2",
+   "dE": 2.16,
+   "dh": 0.47,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_O-round__v2_s749062867.png",
+   "kind": "v2",
+   "dE": 1.89,
+   "dh": 0.0,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_O-round_s1690139278.png",
+   "kind": "pass1",
+   "dE": 3.51,
+   "dh": 1.1,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_closed__v2_s225846899.png",
+   "kind": "v2",
+   "dE": 1.44,
+   "dh": 0.39,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_closed_s903466357.png",
+   "kind": "pass1",
+   "dE": 2.62,
+   "dh": 0.63,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_rest-smile__v2_s2108917214.png",
+   "kind": "v2",
+   "dE": 1.59,
+   "dh": 0.16,
+   "fail": false
+  },
+  {
+   "file": "mosh_mouth_rest-smile_s309345826.png",
+   "kind": "pass1",
+   "dE": 1.35,
+   "dh": 0.24,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_00_running__rr1_s351374383.png",
+   "kind": "rr",
+   "dE": 21.01,
+   "dh": 1.32,
+   "fail": true
+  },
+  {
+   "file": "mosh_pose_00_running__rr2_s845065808.png",
+   "kind": "rr",
+   "dE": 26.54,
+   "dh": -0.5,
+   "fail": true
+  },
+  {
+   "file": "mosh_pose_00_running__rr3_s630834482.png",
+   "kind": "rr",
+   "dE": 24.42,
+   "dh": 1.5,
+   "fail": true
+  },
+  {
+   "file": "mosh_pose_00_running_s1340869952.png",
+   "kind": "pass1",
+   "dE": 20.64,
+   "dh": 4.5,
+   "fail": true
+  },
+  {
+   "file": "mosh_pose_00_running_s1340869952__pn.png",
+   "kind": "pn",
+   "dE": 1.55,
+   "dh": 0.09,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_01_jumping_s1896421678.png",
+   "kind": "pass1",
+   "dE": 1.35,
+   "dh": -0.11,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_02_falling__v2_s1218959570.png",
+   "kind": "v2",
+   "dE": 3.58,
+   "dh": -0.17,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_02_falling__v2_s1229969461.png",
+   "kind": "v2",
+   "dE": 6.37,
+   "dh": 0.35,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_02_falling__v2_s1345235054.png",
+   "kind": "v2",
+   "dE": 7.59,
+   "dh": -0.2,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_02_falling__v2_s1921251095.png",
+   "kind": "v2",
+   "dE": 4.77,
+   "dh": -0.6,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_02_falling_s233406156.png",
+   "kind": "pass1",
+   "dE": 1.48,
+   "dh": -0.42,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_03_slipping__v2_s1892991771.png",
+   "kind": "v2",
+   "dE": 2.07,
+   "dh": -0.58,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_03_slipping__v2_s705433520.png",
+   "kind": "v2",
+   "dE": 5.3,
+   "dh": -0.19,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_03_slipping_s1259832272.png",
+   "kind": "pass1",
+   "dE": 0.9,
+   "dh": 0.8,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_04_sneaking__v2_s2026072708.png",
+   "kind": "v2",
+   "dE": 5.52,
+   "dh": 1.1,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_04_sneaking__v2_s480819622.png",
+   "kind": "v2",
+   "dE": 4.07,
+   "dh": -0.43,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_04_sneaking_s1398285215.png",
+   "kind": "pass1",
+   "dE": 1.35,
+   "dh": 0.24,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_05_pointing_s1172762987.png",
+   "kind": "pass1",
+   "dE": 0.81,
+   "dh": 0.28,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_06_shrugging__v2_s772206197.png",
+   "kind": "v2",
+   "dE": 0.73,
+   "dh": -0.09,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_06_shrugging__v2_s84459767.png",
+   "kind": "v2",
+   "dE": 0.45,
+   "dh": -0.13,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_06_shrugging_s876829230.png",
+   "kind": "pass1",
+   "dE": 1.13,
+   "dh": -0.32,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_07_facepalming__v2_s2110783973.png",
+   "kind": "v2",
+   "dE": 0.94,
+   "dh": -0.95,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_07_facepalming__v2_s686883962.png",
+   "kind": "v2",
+   "dE": 5.26,
+   "dh": 0.72,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_07_facepalming_s627920314.png",
+   "kind": "pass1",
+   "dE": 1.02,
+   "dh": -0.47,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_08_carrying__v2_s109693668.png",
+   "kind": "v2",
+   "dE": 0.7,
+   "dh": 0.1,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_08_carrying_s176989749.png",
+   "kind": "pass1",
+   "dE": 0.36,
+   "dh": 0.04,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_09_sitting__rr1_s856584559.png",
+   "kind": "rr",
+   "dE": 26.22,
+   "dh": 1.12,
+   "fail": true
+  },
+  {
+   "file": "mosh_pose_09_sitting_s1809575602.png",
+   "kind": "pass1",
+   "dE": 17.65,
+   "dh": 6.24,
+   "fail": true
+  },
+  {
+   "file": "mosh_pose_09_sitting_s1809575602__pn.png",
+   "kind": "pn",
+   "dE": 1.3,
+   "dh": -0.23,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_10_lying__v2_s222990830.png",
+   "kind": "v2",
+   "dE": 8.0,
+   "dh": 1.56,
+   "fail": true
+  },
+  {
+   "file": "mosh_pose_10_lying__v2_s810083012.png",
+   "kind": "v2",
+   "dE": 11.69,
+   "dh": 2.53,
+   "fail": true
+  },
+  {
+   "file": "mosh_pose_10_lying__v2_s810083012__pn.png",
+   "kind": "v2",
+   "dE": 4.4,
+   "dh": -0.8,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_10_lying_s1569619478.png",
+   "kind": "pass1",
+   "dE": 2.43,
+   "dh": 1.11,
+   "fail": false
+  },
+  {
+   "file": "mosh_pose_11_celebrating_s1764634037.png",
+   "kind": "pass1",
+   "dE": 0.8,
+   "dh": 0.16,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_34__v2_s1387636726.png",
+   "kind": "v2",
+   "dE": 0.47,
+   "dh": -0.17,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_34__v2_s1553087475.png",
+   "kind": "v2",
+   "dE": 0.64,
+   "dh": -0.34,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_34__v2_s1762292089.png",
+   "kind": "v2",
+   "dE": 1.59,
+   "dh": -0.42,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_34__v2_s254595420.png",
+   "kind": "v2",
+   "dE": 3.37,
+   "dh": 0.32,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_34__v2_s411495412.png",
+   "kind": "v2",
+   "dE": 0.88,
+   "dh": -0.49,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_34_s1067351576.png",
+   "kind": "pass1",
+   "dE": 10.23,
+   "dh": 5.89,
+   "fail": true
+  },
+  {
+   "file": "mosh_turn_back__v2_s492352387.png",
+   "kind": "v2",
+   "dE": 1.63,
+   "dh": 0.03,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_back__v2_s854198974.png",
+   "kind": "v2",
+   "dE": 1.12,
+   "dh": 0.1,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_back_s1493057708.png",
+   "kind": "pass1",
+   "dE": 1.5,
+   "dh": -0.46,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_front__v2_s710381612.png",
+   "kind": "v2",
+   "dE": 1.5,
+   "dh": -0.01,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_front__v2_s961242221.png",
+   "kind": "v2",
+   "dE": 2.45,
+   "dh": 0.47,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_front_s790873240.png",
+   "kind": "pass1",
+   "dE": 27.42,
+   "dh": 9.71,
+   "fail": true
+  },
+  {
+   "file": "mosh_turn_side__v2_s1610573729.png",
+   "kind": "v2",
+   "dE": 1.61,
+   "dh": 0.42,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_side__v2_s279218473.png",
+   "kind": "v2",
+   "dE": 0.78,
+   "dh": -0.38,
+   "fail": false
+  },
+  {
+   "file": "mosh_turn_side_s1821111090.png",
+   "kind": "pass1",
+   "dE": 0.55,
+   "dh": -0.53,
+   "fail": false
+  }
+ ]
+}
